@@ -284,3 +284,34 @@ html.mo .ttl .n{animation:none!important;opacity:1!important}
 html.mo .ttl .w{opacity:0;translate:-.32em 0;filter:blur(7px);transition:opacity .7s ease,translate .95s cubic-bezier(.16,1,.3,1),filter .7s ease;transition-delay:calc(var(--w)*75ms + 80ms)}
 html.mo .ttl.in .w{opacity:1;translate:0 0;filter:blur(0)}
 html.mo:not(.go) .hero .ttl.in .w{opacity:0;translate:-.32em 0;filter:blur(7px)}
+
+/* v0.13 the bubbles now each say something different, so on tablet and phone they are placed so none covers another */
+@media(max-width:1100px){
+.echo{height:360px}
+.echo span:not(.me){left:auto!important;right:auto!important}
+.echo span:nth-child(1){left:0!important;top:1%!important}
+.echo span:nth-child(2){left:36%!important;top:5%!important}
+.echo span:nth-child(3){right:0!important;top:1%!important}
+.echo span:nth-child(4){left:7%!important;top:23%!important}
+.echo span:nth-child(5){right:7%!important;top:25%!important}
+.echo .me{top:52%!important}
+.echo span:nth-child(6){left:3%!important;top:78%!important}
+.echo span:nth-child(7){left:39%!important;top:83%!important}
+.echo span:nth-child(8){right:2%!important;top:77%!important}
+}
+@media(max-width:760px){
+.echo{height:470px}
+.echo span:nth-child(1){left:0!important;top:0!important}
+.echo span:nth-child(2){left:auto!important;right:0!important;top:9%!important}
+.echo span:nth-child(3){left:3%!important;right:auto!important;top:18.5%!important}
+.echo span:nth-child(4){left:auto!important;right:0!important;top:28%!important}
+.echo .me{top:46%!important}
+.echo span:nth-child(5){left:0!important;right:auto!important;top:62%!important}
+.echo span:nth-child(6){left:auto!important;right:5%!important;top:71.5%!important}
+.echo span:nth-child(7){left:7%!important;right:auto!important;top:81%!important}
+.echo span:nth-child(8){left:auto!important;right:0!important;top:90.5%!important}
+}
+/* each bubble is now meant to be read, so none is faded far back */
+.echo span:not(.me){--o:1!important;color:#6f6a85}
+.echo span:not(.me):nth-child(even){--o:.82!important}
+@media(max-width:760px){.echo span:nth-child(1){top:2%!important}.echo span:nth-child(8){top:88.5%!important;right:2%!important}.echo span:nth-child(2),.echo span:nth-child(4){right:2%!important}}
