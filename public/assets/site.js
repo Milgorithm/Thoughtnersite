@@ -1,4 +1,4 @@
-/* Thoughtner public site v0.10. No tracking, no outside requests. */
+/* Thoughtner public site v0.11. The two outside scripts, analytics and the bot check, are in the page head. */
 (function () {
   var d = document.documentElement;
 
