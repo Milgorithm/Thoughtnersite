@@ -325,3 +325,19 @@ html.mo .say div.in{animation:bob 7.5s ease-in-out infinite;animation-delay:calc
 .rc p.fp{font-family:TM;font-size:.6rem;line-height:1.5;letter-spacing:.03em;text-transform:uppercase;color:#8c879e;margin-top:14px;max-width:30em}
 .rc p.fp span{color:#7c3aed;margin-right:.3em}
 html.mo .rc.in p.fp{transition-delay:3.2s}
+
+/* v0.16 institutional partnerships */
+.pnote{margin-top:26px;display:inline-block;font-family:TM;font-size:.8rem;line-height:1.6;color:var(--muted);border:1px dashed var(--line2);border-radius:14px;padding:10px 16px;max-width:620px}
+.secnav{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.secnav a{font-family:TM;font-size:.78rem;letter-spacing:.04em;padding:7px 14px;border-radius:99px;border:1px solid var(--line2);color:var(--text)}
+.secnav a[aria-current]{background:var(--pri);border-color:var(--pri);color:#fff}
+.fgrid.pc .fc .more{margin-top:auto;padding-top:10px}
+.fc .now a,.keep small a{color:var(--eye);text-decoration:underline;text-underline-offset:3px}
+.pduo{display:grid;grid-template-columns:minmax(0,1.15fr) 380px;gap:70px;align-items:center}
+.pduo .rc li b{font-size:.8rem}
+.end.sig{margin-top:0}
+.sig .slot{font-size:clamp(1.9rem,6.4vw,5.6rem)}
+.sec .legend.rv{margin-bottom:-20px}
+@media(max-width:1000px){.pduo{grid-template-columns:1fr;gap:50px}}
+@media(min-width:1001px){.fgrid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid.two .fc{transform:none}.fgrid.two .fc:nth-child(odd){transform:rotate(-.4deg)}.fgrid.two .fc:nth-child(even){transform:rotate(.4deg)}}
+.lines.one{margin-top:34px}.lines.one p{border-bottom:0;padding:0!important}.lead.meet{margin-top:30px;color:var(--white)}

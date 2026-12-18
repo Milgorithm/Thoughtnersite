@@ -9,6 +9,11 @@ PAGES = {  # file: (browser title, description, shown in top menu as)
     "philosophy": ("Philosophy | Thoughtner", "Easier is everywhere. We built for rewarding.", "Philosophy"),
     "features": ("Features | Thoughtner", "What is on the Thoughtner platform, and how far along each part is.", "Features"),
     "walls": ("The walls | Thoughtner", "What the Thoughtner platform keeps its agents away from, what it collects, and how far along each protection is.", "The walls"),
+    "partnerships": ("Institutional partnerships | Thoughtner", "For universities, companies and public agencies that want original work back: what a partnership with Thoughtner would look like, and what the platform can show today.", None),
+    "partnerships-education": ("For education | Thoughtner", "How Thoughtner lets a student show the thinking behind their work, and what a graduate program can check for itself.", None),
+    "partnerships-corporate": ("For companies | Thoughtner", "For teams whose analysis has started to read like everyone else's: a research platform that has the analyst take a position first.", None),
+    "partnerships-government": ("For public agencies | Thoughtner", "For analysts whose recommendations carry a signature: what Thoughtner holds them to, and where the platform stands today.", None),
+    "originality-optical": ("Originality Optical: coming soon | Thoughtner", "Coming soon: a set of questions for telling whether an AI platform adds to a person's thinking or stands in for it.", None),
     "terms": ("Terms of use | Thoughtner", "Terms of use for the Thoughtner website.", None),
     "privacy": ("Privacy | Thoughtner", "What the Thoughtner website collects and what it does with it.", None),
 }
@@ -26,7 +31,7 @@ def header(cur):
 '''
 def footer(cur):
     ea = "#early-access" if cur == "index" else "./#early-access"
-    return f'''<footer><div class="big" aria-hidden="true"><i>Thought</i><b>[ner]</b></div><div class="c"><div class="fg"><div>{WM}<p class="ft">Your thought partner</p><p class="duo"><i>The art of thinking.</i> <b><span aria-hidden="true">[</span>The science of AI.<span aria-hidden="true">]</span></b></p></div><nav class="fl" aria-label="Footer">{links(cur, MENU[1:] + ["terms", "privacy"])}<a href="mailto:support@thoughtner.com">Contact</a><a href="{ea}">Early access</a></nav></div><div class="fb"><span>© 2026 Thoughtner. All rights reserved.</span><span>Switching the currency of AI execution from money to cognition.</span></div></div></footer>
+    return f'''<footer><div class="big" aria-hidden="true"><i>Thought</i><b>[ner]</b></div><div class="c"><div class="fg"><div>{WM}<p class="ft">Your thought partner</p><p class="duo"><i>The art of thinking.</i> <b><span aria-hidden="true">[</span>The science of AI.<span aria-hidden="true">]</span></b></p></div><nav class="fl" aria-label="Footer">{links(cur, MENU[1:] + ["partnerships", "originality-optical", "terms", "privacy"])}<a href="mailto:support@thoughtner.com">Contact</a><a href="{ea}">Early access</a></nav></div><div class="fb"><span>© 2026 Thoughtner. All rights reserved.</span><span>Switching the currency of AI execution from money to cognition.</span></div></div></footer>
 '''
 head = (SRC / "_head.html").read_text(); tail = (SRC / "_footer_scripts.html").read_text()
 for key, (title, desc, _) in PAGES.items():

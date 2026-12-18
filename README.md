@@ -1,9 +1,9 @@
 # Thoughtner public site (thoughtner.com)
 
-Version 0.15 · December 18, 2026 · Built with Claude for Quintin Lee. The app itself lives at thoughtner.ai and is a separate project: nothing here touches it.
+Version 0.16 · December 18, 2026 · Built with Claude for Quintin Lee. The app itself lives at thoughtner.ai and is a separate project: nothing here touches it.
 
 ## What is here
-- `src/` page bodies, one file per page, plus the shared head and scripts. Eight pages: Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Terms of use, Privacy.
+- `src/` page bodies, one file per page, plus the shared head and scripts. Thirteen pages: Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Institutional partnerships (with pages for education, companies and public agencies, linked from the footer), Originality Optical (a coming-soon page, footer only), Terms of use, Privacy.
 - `build.py` puts the shared header and footer around each body and writes `public/`. Run `python3 build.py` after any change.
 - `public/` the finished site. Netlify publishes this folder (`netlify.toml`). No build step is needed on Netlify.
 
