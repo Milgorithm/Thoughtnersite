@@ -28,12 +28,20 @@ export default async (request, context) => {
     body.set("CFFDEST", cut(h.get("sec-fetch-dest"), 20));
     body.set("CFREF", cut(ref, 250)); // only the host of the referring page leaves
   }
+  // "passed": the service answered and let the visitor in. "open": it did not answer in time, so the visitor was let in.
+  let state = "open";
   try {
     const res = await fetch(CHECK_URL, { method: "POST", body, signal: AbortSignal.timeout(1000) });
-    if (!res.ok) return;
-    const answer = (await res.text()).trim();
-    if (answer && answer !== "OK") return Response.redirect(`https://cloudfilt.com/stop-${ip}-${SITE_ID}`, 307);
+    if (res.ok) {
+      const answer = (await res.text()).trim();
+      if (answer && answer !== "OK") return Response.redirect(`https://cloudfilt.com/stop-${ip}-${SITE_ID}`, 307);
+      state = answer === "OK" ? "passed" : "open";
+    }
   } catch { /* timeout or network error: let the visitor in */ }
+  // A response header that says whether the check ran, so it can be verified from outside. It carries no secret.
+  const page = await context.next();
+  page.headers.set("x-bot-check", state);
+  return page;
 };
 
 export const config = { path: "/*" };
