@@ -1,6 +1,6 @@
 # Thoughtner public site (thoughtner.com)
 
-Version 0.13 · December 18, 2026 · Built with Claude for Quintin Lee. The app itself lives at thoughtner.ai and is a separate project: nothing here touches it.
+Version 0.14 · December 18, 2026 · Built with Claude for Quintin Lee. The app itself lives at thoughtner.ai and is a separate project: nothing here touches it.
 
 ## What is here
 - `src/` page bodies, one file per page, plus the shared head and scripts. Eight pages: Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Terms of use, Privacy.
