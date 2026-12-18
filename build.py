@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""Builds the Thoughtner public site: src/*.html (page bodies) -> public/*.html. Run: python3 build.py"""
+import re, pathlib
+ROOT = pathlib.Path(__file__).parent; SRC = ROOT / "src"; OUT = ROOT / "public"
+PAGES = {  # file: (browser title, description, shown in top menu as)
+    "index": ("Thoughtner | Your thought partner", "Thoughtner is a research app that runs on your thinking. Its features are paid for in thought, so the ideas you leave with are your own.", "Home"),
+    "how-it-works": ("How it works | Thoughtner", "Two partners, each keeping the other honest: how a Thinker and a Thoughtner work together.", "How it works"),
+    "thoughtner-vs-agent": ("Thoughtner vs. agent | Thoughtner", "What Thoughtner gates, and what it does not do, so you can decide before you sign up.", "Thoughtner vs. agent"),
+    "philosophy": ("Philosophy | Thoughtner", "Easier is everywhere. We built for rewarding.", "Philosophy"),
+    "features": ("Features | Thoughtner", "What is in the Thoughtner app, and how far along each part is.", "Features"),
+    "walls": ("The walls | Thoughtner", "What the Thoughtner app keeps its agents away from, what it collects, and how far along each protection is.", "The walls"),
+    "terms": ("Terms of use | Thoughtner", "Terms of use for the Thoughtner website.", None),
+    "privacy": ("Privacy | Thoughtner", "What the Thoughtner website collects and what it does with it.", None),
+}
+WM = '<span class="wm" role="img" aria-label="Thoughtner"><i>Thought</i><span aria-hidden="true" style="margin:0 .04em 0 .06em">[</span><em aria-hidden="true">ner</em><span aria-hidden="true" style="margin-left:.04em">]</span></span>'
+href = lambda k: "./" if k == "index" else k + ".html"
+def links(cur, keys): return "".join(f'<a href="{href(k)}"{" aria-current=\"page\"" if k == cur else ""}>{PAGES[k][2] or PAGES[k][0].split(" |")[0]}</a>' for k in keys)
+MENU = [k for k, v in PAGES.items() if v[2]]
+def header(cur):
+    ea = "#early-access" if cur == "index" else "./#early-access"
+    return f'''<header><nav class="nav" aria-label="Primary"><div class="l"><a class="mk" href="./" aria-label="Thoughtner home"><img class="dk-i" src="assets/img/thoughtner-app-icon.png" alt="" width="40" height="40"><img class="lt-i" src="assets/img/thoughtner-app-icon-purple.png" alt="" width="40" height="40"><span><span style="font-size:22px;display:block">{WM}</span><small>Your thought partner</small></span></a><div class="links">{links(cur, MENU)}</div></div>
+<div style="display:flex;align-items:center"><a class="cta" href="{ea}">Early access</a>
+<button class="tg" type="button" aria-label="Switch between dark and light"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+<button class="bur" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></nav></header>
+<div class="dw" id="drawer"><div class="dw-bg"></div><div class="dw-p" role="dialog" aria-label="Menu"><button class="x" type="button" aria-label="Close menu">×</button>{links(cur, MENU)}<a class="go" href="{ea}">Early access</a></div></div>
+'''
+def footer(cur):
+    ea = "#early-access" if cur == "index" else "./#early-access"
+    return f'''<footer><div class="big" aria-hidden="true"><i>Thought</i><b>[ner]</b></div><div class="c"><div class="fg"><div>{WM}<p class="ft">Your thought partner</p><p class="duo"><i>The art of thinking.</i> <b><span aria-hidden="true">[</span>The science of AI.<span aria-hidden="true">]</span></b></p></div><nav class="fl" aria-label="Footer">{links(cur, MENU[1:] + ["terms", "privacy"])}<a href="mailto:support@thoughtner.com">Contact</a><a href="{ea}">Early access</a></nav></div><div class="fb"><span>© 2026 Thoughtner. All rights reserved.</span><span>Switching the currency of AI execution from money to cognition.</span></div></div></footer>
+'''
+head = (SRC / "_head.html").read_text(); tail = (SRC / "_footer_scripts.html").read_text()
+for key, (title, desc, _) in PAGES.items():
+    h = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", head)
+    h = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{desc}">', h)
+    h = h.replace('<link rel="icon"', f'<link rel="canonical" href="https://thoughtner.com/{"" if key == "index" else key}">\n<link rel="icon"')
+    if key != "index": h = h.replace('d.classList.add("mo","intro-on")', 'd.classList.add("mo","go")')  # the wordmark intro plays on the home page only
+    body = (SRC / f"{key}.html").read_text()
+    (OUT / f"{key}.html").write_text(h + header(key) + '\n<main id="main">\n' + body + "</main>\n\n" + footer(key) + tail)
+    print("built", key)
