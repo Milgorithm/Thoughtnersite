@@ -11,7 +11,7 @@ PAGES = {  # file: (browser title, description, shown in top menu as)
     "walls": ("The walls | Thoughtner", "What the Thoughtner platform keeps its agents away from, what it collects, and how far along each protection is.", "The walls"),
     "partnerships": ("Institutional partnerships | Thoughtner", "For universities, companies and public agencies that want original work back: what a partnership with Thoughtner would look like, and what the platform can show today.", None),
     "partnerships-education": ("For education | Thoughtner", "How Thoughtner lets a student show the thinking behind their work, and what a graduate program can check for itself.", None),
-    "partnerships-corporate": ("For companies | Thoughtner", "For teams whose analysis has started to read like everyone else's: a research platform that has the team take a position first.", None),
+    "partnerships-corporate": ("For companies | Thoughtner", "For teams whose work has started to read like everyone else's: a research platform that has the team take a position first.", None),
     "partnerships-government": ("For public agencies | Thoughtner", "For analysts whose recommendations carry a signature: what Thoughtner holds them to, and where the platform stands today.", None),
     "originality-optical": ("Originality Optical: coming soon | Thoughtner", "Coming soon: a set of questions for telling whether an AI platform adds to a person's thinking or stands in for it.", None),
     "self-hosting": ("Self-hosting | Thoughtner", "Self-hosting, the Thoughtner way: the thinking runs in your own head. The platform itself is hosted by us, with no on-premise install.", None),
