@@ -1,0 +1,101 @@
+# Thoughtner website: handoff
+
+Version 1.0 · December 18, 2026 · Built with Claude for Quintin Lee.
+
+For the next agent working on thoughtner.com. It overlaps `README.md`: the README says what the site is and how it is laid out; this file adds Quintin's rules, the current state, and what is open. It replaces nothing. It sits in the repository root and is not published (Netlify serves `public/` only).
+
+## 1. Where things stand
+
+- Live: https://thoughtner.com, site v0.27, 17 pages. Repository `Milgorithm/Thoughtnersite`, branch `main`. Netlify publishes `public/` from `main` with no build step.
+- **Sales are open.** The Pricing page's button goes to a live Stripe checkout for founding seats (section 6). Treat every change to Pricing, Terms and Privacy as a change to a page people buy from.
+- The app is a separate project (`Milgorithm/Augmentee`). Nothing here touches it. Never change the app or its files from website work.
+
+## 2. Quintin's rules for the site
+
+His words, from the brief that started this work:
+
+- "Describe only what is built. Check HANDOFF.md before claiming any capability, and tell me when a claim is ahead of the product." (`HANDOFF.md` is the app's, in the app repository.)
+- "No invented numbers, customers, testimonials or results."
+- "Match the app's brand, with dark and light versions."
+- "Show me a sample image before writing code, at phone, tablet and desktop width."
+- "MILGO and Milgorithm business material stay out unless I say otherwise."
+- "My working rules in NEXT-CHAT.md apply to the website too."
+
+Rules that have come up since, also his:
+
+- Publish only on his word. He gave permission to publish through the Git repository in the Milgorithm account. Never use a Netlify connector's deploy action: it would publish to the wrong project.
+- Never enter keys, tokens or passwords anywhere. He enters secrets. The bot-protection private key lives only as a Netlify environment variable and must never be written into a file or repeated.
+- Sign-ins and permission pop-ups are his. Never sign out of his sessions.
+- Never overwrite a version. Raise the version number in `README.md` and keep a copy of the old one.
+- Vendor names never reach a reader. Advertise capabilities, by what they do. His words: "We advertise capabiltiies only". Social network names are fine: they are what is searched, not who supplies it.
+- "You can be specific while being general." His example: "over a billion data points".
+- Thoughtner is a "research platform", not an "app".
+- Every inquiry address on the site is beta@thoughtner.ai.
+- Every early-access, list and beta button leads to the Pricing page.
+- The Privacy page describes outside services by role, never by name.
+- He dislikes open questions. Give him options to pick from, lead with the point, and push back with evidence. He tweaks as he goes: show each visible change at all three widths.
+- Tax and legal points are recorded as questions for his accountant or attorney, without repeated disclaimers.
+
+## 3. How the site is built
+
+- Plain HTML, CSS and JavaScript. No framework.
+- `src/<page>.html` holds each page's body. `build.py` wraps it with the shared head, header and footer and writes `public/<page>.html`. Run `python3 build.py` after every change to `src/` or `build.py`.
+- Pages and their titles are listed in `PAGES` in `build.py`. The footer's link list is built there too.
+- `public/assets/site.css` is one file. New styles are appended at the end with a comment. **Check that a class name is free before adding it.** Names already taken that caused trouble: `.fp`, `.gates`, `.gate`, `.rm`, `.rdm`, `.plan`, `.pc`.
+- Brand: violet `#7c3aed`, `#a78bfa`, `#c4b5fd`. Colours come from CSS variables (`--white`, `--text`, `--muted`, `--line`, `--card`, `--eye`), which switch with the theme. The theme is stored in the browser under `thoughtner-site:theme`.
+- Motion: elements with `.rv` or `.io` are revealed on scroll and receive `.in`.
+- Outside scripts (analytics and bot protection) load from `src/_head.html`. A Netlify edge function in `netlify/edge-functions/` checks each page request on the server.
+- The early-access form is a Netlify form named `early-access`. It now lives on the Pricing page only (`#early-access`). It has never been tested on the live site.
+
+## 4. Checking and publishing
+
+Check before every publish:
+
+1. `cd public && python3 -m http.server 8765` in one shell.
+2. `python3 tools/check.py` for every page, or `python3 tools/check.py pricing terms` for some. It needs Playwright and Chrome, and must print `problems: 0`.
+3. Look at the captures yourself. Lazy images load only after scrolling: the script scrolls first.
+4. Stop the server by its process id.
+
+Publish: commit to `main` and push. Netlify picks it up in about a minute. Then confirm on the live site that each changed page returns 200 and carries the new text. Netlify rewrites page links to short addresses (`/pricing`), which is expected.
+
+## 5. The pages
+
+Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Institutional partnerships (hub, education, companies, public agencies), Originality Optical (coming soon), Self-hosting, Why pay more for less?, Roadmap, Pricing, Terms of use, Privacy.
+
+- Screens of the real app are in `public/assets/img/app/`. The gate screens were captured from the main app on December 18. On Pricing, the first tablet holds Quintin's own screenshot of the beta workspace, and the second a capture of the Social research card from the main app.
+- Pricing says: $399 a month locked for 50 founding members, $499 after; one payment, then nothing charged until the full beta opens; a prototype within 7 days of payment; the desktop edition's initial fee waived; the S3T newsletter (Systems 3 Thinking).
+
+## 6. Stripe
+
+- Account: Milgorithm Technologies, live mode. Other products on the account belong to other work and must not be touched.
+- Product `prod_VppoulRg4bUBTj`. One-time $399 price `price_1UoA8WHsbAXV5Uar3X6kFXWk`. Monthly $399 price `price_1UoA8XHsbAXV5UarFtUrkbg0` (for billing from the Beta release; nobody is on it).
+- Checkout link `plink_1UoAETHsbAXV5UarMEWV8nWW`, capped at 50 payments, with Quintin as the seller (the account's Managed Payments default is switched off for this link only). No sales tax is collected: a question for his accountant.
+- Charging anyone, refunding anyone, or starting monthly billing happens only on his word.
+
+## 7. Open visual items
+
+He has "minor visual issues" with the current site that he has not listed yet. Ask him for them first. Known ones:
+
+1. **The two tablet screens on Pricing do not match.** The first shows the whole beta workspace; the second shows a card only. He wants both to show the whole workspace, captured fresh so each section is complete. The beta workspace's code is not in either repository yet, so it cannot be run and captured: it needs his capture, or the code pushed.
+2. The first tablet's image has a mouse cursor on the map, and the app's footer line overlaps the bottom of the analysis card.
+3. On phones the tablets show the desktop image shrunk. Phone-width captures would read better.
+4. The footer has both "Pricing" and "Early access", and both lead to the same page.
+5. Home marks Thought Credits "in development"; the Roadmap marks them "next".
+6. Pricing says "No agents in it yet" beside a screen that shows "Automated analysis".
+7. The Roadmap does not mention the prototype or the founding-member benefits.
+
+## 8. Open decisions, his to make
+
+- The refund and cancelling rule. The Terms read "to be confirmed".
+- The Terms and Privacy pages carry a banner: a draft, not reviewed by an attorney, not in force. The governing state is also "to be confirmed".
+- Whether beta@thoughtner.ai receives mail. Not confirmed.
+- Whether March 1, 2027, his target for the full beta, appears anywhere public. The Roadmap says "No dates. On purpose."
+- People data: his records limit it to people in public roles, pending his approval. Pricing says "who is named with it" and no more.
+- Facebook and Threads: his records list them beside the six networks named on Pricing. Add them once confirmed.
+- Public archive captures are blocked by the site's own bot check. Options given to him: allow the archive's crawler by name, allow it in the bot-protection dashboard, or skip.
+- Whether Pricing joins the top menu. Today it is in the footer.
+
+## 9. For his attorney and accountant
+
+- Attorney: presale terms and the refund rule; one payment covering an open-ended wait; the 7-day promise; the price-lock wording and what ends it; what is owed if the desktop edition never ships; the "over a billion data points" line and the named networks; trademarks (Thoughtner, Rede, Humi, Thought Credits, S3T).
+- Accountant: sales tax on founding seats; how money taken before delivery is recorded; whether a waived future fee affects that.

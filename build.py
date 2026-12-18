@@ -26,7 +26,7 @@ href = lambda k: "./" if k == "index" else k + ".html"
 def links(cur, keys): return "".join(f'<a href="{href(k)}"{" aria-current=\"page\"" if k == cur else ""}>{PAGES[k][2] or PAGES[k][0].split(" |")[0]}</a>' for k in keys)
 MENU = [k for k, v in PAGES.items() if v[2]]
 def header(cur):
-    ea = "#early-access" if cur == "index" else "./#early-access"
+    ea = "pricing.html"
     return f'''<header><nav class="nav" aria-label="Primary"><div class="l"><a class="mk" href="./" aria-label="Thoughtner home"><img class="dk-i" src="assets/img/thoughtner-app-icon.png" alt="" width="40" height="40"><img class="lt-i" src="assets/img/thoughtner-app-icon-purple.png" alt="" width="40" height="40"><span><span style="font-size:22px;display:block">{WM}</span><small>Your thought partner</small></span></a><div class="links">{links(cur, MENU)}</div></div>
 <div style="display:flex;align-items:center"><a class="cta" href="{ea}">Early access</a>
 <button class="tg" type="button" aria-label="Switch between dark and light"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
@@ -34,7 +34,7 @@ def header(cur):
 <div class="dw" id="drawer"><div class="dw-bg"></div><div class="dw-p" role="dialog" aria-label="Menu"><button class="x" type="button" aria-label="Close menu">×</button>{links(cur, MENU)}<a class="go" href="{ea}">Early access</a></div></div>
 '''
 def footer(cur):
-    ea = "#early-access" if cur == "index" else "./#early-access"
+    ea = "pricing.html"
     return f'''<footer><div class="big" aria-hidden="true"><i>Thought</i><b>[ner]</b></div><div class="c"><div class="fg"><div>{WM}<p class="ft">Your thought partner</p><p class="duo"><i>The art of thinking.</i> <b><span aria-hidden="true">[</span>The science of AI.<span aria-hidden="true">]</span></b></p></div><nav class="fpar" aria-label="Institutional partnerships">{"".join(f'<a{" class=\"h\"" if k == "partnerships" else ""} href="{href(k)}"{" aria-current=\"page\"" if k == cur else ""}>{lab}</a>' for k, lab in (("partnerships", "Institutional partnerships"), ("partnerships-education", "Education"), ("partnerships-corporate", "Corporate"), ("partnerships-government", "Government")))}</nav><nav class="fl" aria-label="Footer">{links(cur, MENU[1:] + ["originality-optical", "self-hosting", "why-pay-more-for-less", "roadmap", "pricing", "terms", "privacy"])}<a href="mailto:beta@thoughtner.ai">Contact</a><a href="{ea}">Early access</a></nav></div><div class="fb"><span>© 2026 Thoughtner. All rights reserved.</span><span class="co">A Milgorithm Technologies platform</span><span>Switching the currency of AI execution from money to cognition.</span></div></div></footer>
 '''
 head = (SRC / "_head.html").read_text(); tail = (SRC / "_footer_scripts.html").read_text()

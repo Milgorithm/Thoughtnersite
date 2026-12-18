@@ -1,6 +1,6 @@
 # Thoughtner public site (thoughtner.com)
 
-Version 0.26 · December 18, 2026 · Built with Claude for Quintin Lee. The app itself lives at thoughtner.ai and is a separate project: nothing here touches it.
+Version 0.27 · December 18, 2026 · Built with Claude for Quintin Lee. The app itself lives at thoughtner.ai and is a separate project: nothing here touches it.
 
 ## What is here
 - `src/` page bodies, one file per page, plus the shared head and scripts. Seventeen pages: Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Institutional partnerships (with pages for education, companies and public agencies, linked from the footer), Originality Optical (a coming-soon page, footer only), Self-hosting (footer only), Why pay more for less? (footer only), Roadmap (footer only), Pricing (footer only), Terms of use, Privacy.
@@ -24,3 +24,5 @@ Version 0.26 · December 18, 2026 · Built with Claude for Quintin Lee. The app 
 - The early-access form relies on Netlify Forms (Claude's choice, unconfirmed). Not tested on a live deploy.
 - No About page: what it says about him and the company is his to decide.
 - The intro plays on every visit to the home page. "Once per visit" is not built: he has not ruled on it.
+
+- `WEBSITE-HANDOFF.md` rules, current state and open items for the next person or agent. `tools/check.py` the layout check run before each publish. Neither is published.
