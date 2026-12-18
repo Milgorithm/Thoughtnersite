@@ -363,3 +363,6 @@ footer .fb{border-top:0;padding-top:8px}
 /* Footer bottom row: copyright, parent line in the centre, tagline. Stacks below 1001px. */
 footer .fb{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px 24px}footer .fb .co{text-align:center;letter-spacing:.04em;color:var(--text)}footer .fb span:last-child{text-align:right}
 @media(max-width:1000px){footer .fb{grid-template-columns:1fr}footer .fb .co,footer .fb span:last-child{text-align:left}}
+/* Footer: Institutional partnerships with its three audience pages listed under it as shortcuts. Sits beside the wordmark on wide screens, under it on narrow ones. */
+.fpar{display:flex;flex-direction:column;gap:10px}.fpar a{padding-left:14px;border-left:1px solid var(--line2);transition:color .2s}.fpar a.h{padding-left:0;border-left:0;color:var(--white);margin-bottom:2px}.fpar a:hover,.fpar a[aria-current]{color:var(--white)}
+@media(min-width:761px){footer .fg{display:grid;grid-template-columns:1fr auto;gap:30px 60px;align-items:start}footer .fg>.fl{grid-column:1/-1}}
