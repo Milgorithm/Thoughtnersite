@@ -16,7 +16,7 @@ Version 0.11 · December 18, 2026 · Built with Claude for Quintin Lee. The app 
 
 ## Outside scripts (v0.11)
 - Two scripts are in the head of every page (`src/_head.html`): analytics, and the bot-protection service's script. Both were added on Quintin's instruction on December 18, 2026.
-- `netlify/edge-functions/bot-check.js` runs the bot-protection service's server-side check before each page. It needs the environment variable `CLOUDFILT_KEY`, which the owner enters in Netlify. The key is never written in this repository. With no key set the check is skipped.
+- `netlify/edge-functions/bot-check.js` runs the bot-protection service's server-side check before each page. It needs the environment variable `CLOUDFILT_API_KEY`, which the owner enters in Netlify. The key is never written in this repository. With no key set the check is skipped.
 - The Privacy page describes all of this. Change that page in the same release as any change to what the site loads or sends.
 
 ## Not done

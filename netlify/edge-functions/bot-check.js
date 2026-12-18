@@ -6,13 +6,13 @@
 //   - Fail open: no answer within 1 second, an error, or "OK" lets the visitor in, so an outage never takes the site down.
 //
 // The private key is never in this repository. The owner enters it in Netlify as the environment variable
-// CLOUDFILT_KEY. With no key set, the check is skipped and every visitor passes.
+// CLOUDFILT_API_KEY (the name he used; CLOUDFILT_KEY is read too). With no key set, the check is skipped and every visitor passes.
 const CHECK_URL = "https://api22289.cloudfilt.com/phpcurl";
 const SITE_ID = "3KGPnex6lmySofjlRbuy"; // public site id, the same one the page script carries; not a secret
 const cut = (v, n) => (v || "").slice(0, n);
 
 export default async (request, context) => {
-  const key = Netlify.env.get("CLOUDFILT_KEY");
+  const key = Netlify.env.get("CLOUDFILT_API_KEY") || Netlify.env.get("CLOUDFILT_KEY");
   if (!key || request.method !== "GET") return;
   const url = new URL(request.url);
   // Pages only: images, fonts, styles and scripts are not checked.
