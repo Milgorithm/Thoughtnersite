@@ -360,3 +360,6 @@ html.mo .o2:hover .o2arm,html.mo .o2:hover .o2k{animation-play-state:paused}
 @media(max-width:760px){.o2{margin-top:40px}.o2d{grid-template-columns:1fr;margin-top:40px}}
 /* No divider in the footer: it cut across the background wordmark. */
 footer .fb{border-top:0;padding-top:8px}
+/* Footer bottom row: copyright, parent line in the centre, tagline. Stacks below 1001px. */
+footer .fb{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px 24px}footer .fb .co{text-align:center;letter-spacing:.04em;color:var(--text)}footer .fb span:last-child{text-align:right}
+@media(max-width:1000px){footer .fb{grid-template-columns:1fr}footer .fb .co,footer .fb span:last-child{text-align:left}}
