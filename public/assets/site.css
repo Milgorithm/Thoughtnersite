@@ -341,3 +341,22 @@ html.mo .rc.in p.fp{transition-delay:3.2s}
 @media(max-width:1000px){.pduo{grid-template-columns:1fr;gap:50px}}
 @media(min-width:1001px){.fgrid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid.two .fc{transform:none}.fgrid.two .fc:nth-child(odd){transform:rotate(-.4deg)}.fgrid.two .fc:nth-child(even){transform:rotate(.4deg)}}
 .lines.one{margin-top:34px}.lines.one p{border-bottom:0;padding:0!important}.lead.meet{margin-top:30px;color:var(--white)}
+.pnote a{color:var(--eye);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.side li a{color:var(--eye);text-decoration:underline;text-underline-offset:3px}
+/* Self-hosting: two square cards travel a full circle around the hybrid ring, staying upright. One turn takes 32s. Motion only with html.mo; hovering pauses it. */
+.o2{container-type:inline-size;position:relative;width:min(100%,760px);aspect-ratio:1;margin:56px auto 0}
+.o2c{position:absolute;left:50%;top:50%;width:18cqw;height:18cqw;translate:-50% -50%;display:grid;place-items:center}
+.o2r{position:absolute;inset:0;border-radius:50%;border:2px dashed var(--eye);opacity:.7}
+.o2c b{position:relative;font-family:TS;font-style:italic;font-weight:400;font-size:clamp(.8rem,3.1cqw,1.5rem);color:var(--white)}
+.o2arm{position:absolute;left:50%;top:50%;width:0;height:0}
+.o2k{position:absolute;top:-15.5cqw;width:31cqw;height:31cqw;border-radius:3.4cqw;padding:3.2cqw;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--line2);background:var(--paper);rotate:-1.2deg}
+.o2k.a{left:-50cqw}.o2k.b{left:19cqw;background:#7c3aed;border-color:#7c3aed;box-shadow:0 30px 70px -30px #7c3aed;rotate:1.2deg}
+.o2k small{font-family:TM;font-size:max(8px,1.45cqw);letter-spacing:.06em;color:var(--eye)}.o2k.b small{color:#e9deff}
+.o2k h3{font:300 3.7cqw/1.15 var(--head);letter-spacing:-.04em;margin-top:1.4cqw;color:var(--white)}.o2k.b h3{color:#fff}.o2k h3 em{font-family:TS;font-size:1.1em;letter-spacing:0}
+html.mo .o2arm{animation:o2 32s linear infinite}html.mo .o2k.a{animation:o2a 32s linear infinite}html.mo .o2k.b{animation:o2b 32s linear infinite}html.mo .o2r{animation:o2 40s linear infinite reverse}
+@keyframes o2{to{rotate:360deg}}@keyframes o2a{from{rotate:-1.2deg}to{rotate:-361.2deg}}@keyframes o2b{from{rotate:1.2deg}to{rotate:-358.8deg}}
+html.mo .o2:hover .o2arm,html.mo .o2:hover .o2k{animation-play-state:paused}
+.o2d{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 56px;margin-top:56px}.side.flat{background:none;border:0;padding:0;transform:none;box-shadow:none;border-radius:0}
+@media(max-width:760px){.o2{margin-top:40px}.o2d{grid-template-columns:1fr;margin-top:40px}}
+/* No divider in the footer: it cut across the background wordmark. */
+footer .fb{border-top:0;padding-top:8px}
