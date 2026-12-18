@@ -368,3 +368,39 @@ footer .fb{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;ga
 @media(min-width:761px){footer .fg{display:grid;grid-template-columns:1fr auto;gap:30px 60px;align-items:start}footer .fg>.fl{grid-column:1/-1}}
 /* Tablet widths: the first bubble sits a little lower so its tilted corner is not cut off. */
 @media(min-width:761px) and (max-width:1100px){.echo span:nth-child(1){top:4.5%!important}}
+/* Education: each gate beside a capture of the real screen. Frames stay dark in both themes because the platform is dark. */
+.egates{display:grid;gap:84px;margin-top:64px;list-style:none;padding:0}
+.egate{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:52px;align-items:center}
+.egate:nth-child(even){grid-template-columns:minmax(0,8fr) minmax(0,5fr)}.egate:nth-child(even) .gtx{order:2}
+.gtx{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.gtx small{font-family:TM;font-size:.76rem;letter-spacing:.06em;color:var(--eye)}
+.gtx h3{font:300 clamp(1.5rem,2.3vw,2rem)/1.15 var(--head);letter-spacing:-.04em;color:var(--white)}
+.gtx p{line-height:1.65;color:var(--text)}
+.gtx .now{align-self:stretch;padding-top:14px;border-top:1px dashed var(--line2);font-size:.86rem;color:var(--muted)}
+.scrs{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.scr{margin:0;min-width:0;border-radius:18px;border:1px solid #2d2640;background:#0c0a10;overflow:hidden;box-shadow:0 44px 90px -44px rgba(76,29,149,.6)}
+.scr-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #2a2438;font-family:TM;font-size:.68rem;letter-spacing:.06em;color:#9c95ae}
+.scr-bar i{width:8px;height:8px;border-radius:50%;background:#3a3350}.scr-bar b{font-weight:400;color:#c4b5fd;margin-left:8px}.scr-bar span{margin-left:auto}
+.scr picture{display:block}.scr img{display:block;width:100%;height:auto}
+.scr figcaption{padding:11px 14px;border-top:1px solid #2a2438;font-size:.8rem;line-height:1.5;color:#a8a2b8}
+@media(max-width:1000px){.egates{gap:64px}.egate,.egate:nth-child(even){grid-template-columns:minmax(0,1fr);gap:26px}.egate:nth-child(even) .gtx{order:0}}
+@media(max-width:760px){.scr{max-width:390px;margin-inline:auto}}
+/* Self-hosting: the install and maintenance lines under the headline. */
+.pnote.inst{display:inline-flex;flex-direction:column;gap:4px}.pnote.inst b{font-weight:400;color:var(--eye);margin-right:6px}
+/* Small print under the captured screens, and the funding note on Self-hosting. */
+.fine{margin-top:34px;font-family:TM;font-size:.72rem;letter-spacing:.03em;line-height:1.6;color:var(--muted);max-width:720px}
+.fund{margin-top:64px;padding-top:34px;border-top:1px dashed var(--line2);max-width:760px}
+.fund small{font-family:TM;font-size:.76rem;letter-spacing:.06em;color:var(--eye)}
+.fund h3{font:300 clamp(1.5rem,2.4vw,2rem)/1.15 var(--head);letter-spacing:-.04em;margin-top:12px;color:var(--white)}
+.fund p{margin-top:14px;line-height:1.7;color:var(--text)}
+/* Why pay more for less: the second half of the thesis, set large; and the Home link to the page. */
+.lead.big{font:300 clamp(1.5rem,2.6vw,2.1rem)/1.25 var(--head);letter-spacing:-.03em;color:var(--white);max-width:860px}
+.feel{color:#c4b5fd;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+
+/* Roadmap: a legend of the four statuses, and chips for "next" and "planned". */
+.st.n{border:1px solid #7c3aed;color:var(--eye)}
+.st.p{border:1px dotted var(--line2);color:var(--muted)}
+.rleg{margin-top:34px;display:grid;grid-template-columns:repeat(2,max-content);gap:12px 44px;font:300 .95rem/1.5 Inter,sans-serif;color:var(--text)}
+.rleg li{display:flex;align-items:center;gap:12px}
+.pnote b.fm{font-weight:400;color:var(--eye);margin-right:6px}
+@media(max-width:760px){.rleg{grid-template-columns:1fr}}
