@@ -404,3 +404,26 @@ footer .fb{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;ga
 .rleg li{display:flex;align-items:center;gap:12px}
 .pnote b.fm{font-weight:400;color:var(--eye);margin-right:6px}
 @media(max-width:760px){.rleg{grid-template-columns:1fr}}
+
+/* Pricing: the two prices side by side, the founding one lit. */
+.seats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:56px;max-width:980px}
+.seat{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px;display:flex;flex-direction:column;gap:14px}
+.seat.on{border-color:#7c3aed;box-shadow:0 0 0 6px rgba(124,58,237,.12),0 30px 70px -40px rgba(124,58,237,.7)}
+.seat small{font-family:TM;font-size:.74rem;color:var(--eye);letter-spacing:.05em}
+.seat .amt{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.seat .amt b{font:300 clamp(3.2rem,7vw,5.2rem)/1 var(--head);letter-spacing:-.05em;color:var(--white)}
+.seat:not(.on) .amt b{color:var(--muted)}
+.seat .amt span{font-family:TM;font-size:.8rem;color:var(--muted);letter-spacing:.05em}
+.seat p{color:var(--text);line-height:1.6}
+.seat .st{align-self:flex-start;margin-top:auto}
+@media(max-width:760px){.seats{grid-template-columns:1fr}.seat{padding:28px}}
+
+/* Pricing: three real screens of the Thought Table, the first one wide; and the payment line. */
+.looks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:56px}
+.looks .scr:first-child{grid-column:1/-1}
+.lead.pay{margin-top:34px;color:var(--white)}
+@media(max-width:1000px){.looks{grid-template-columns:minmax(0,1fr)}}
+
+/* Pricing: the small line under the checkout button. */
+.vend .vsub{margin-top:22px;font-size:.86rem;line-height:1.6;color:var(--muted);max-width:520px;margin-inline:auto}
+.vend .vsub a{color:var(--eye);text-decoration:underline;text-underline-offset:3px}
