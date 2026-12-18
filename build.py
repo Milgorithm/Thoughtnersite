@@ -3,12 +3,12 @@
 import re, pathlib
 ROOT = pathlib.Path(__file__).parent; SRC = ROOT / "src"; OUT = ROOT / "public"
 PAGES = {  # file: (browser title, description, shown in top menu as)
-    "index": ("Thoughtner | Your thought partner", "Thoughtner is a research app that runs on your thinking. Its features are paid for in thought, so the ideas you leave with are your own.", "Home"),
+    "index": ("Thoughtner | Your thought partner", "Thoughtner is a research platform that runs on your thinking. Its features are paid for in thought, so the ideas you leave with are your own.", "Home"),
     "how-it-works": ("How it works | Thoughtner", "Two partners, each keeping the other honest: how a Thinker and a Thoughtner work together.", "How it works"),
     "thoughtner-vs-agent": ("Thoughtner vs. agent | Thoughtner", "What Thoughtner gates, and what it does not do, so you can decide before you sign up.", "Thoughtner vs. agent"),
     "philosophy": ("Philosophy | Thoughtner", "Easier is everywhere. We built for rewarding.", "Philosophy"),
-    "features": ("Features | Thoughtner", "What is in the Thoughtner app, and how far along each part is.", "Features"),
-    "walls": ("The walls | Thoughtner", "What the Thoughtner app keeps its agents away from, what it collects, and how far along each protection is.", "The walls"),
+    "features": ("Features | Thoughtner", "What is on the Thoughtner platform, and how far along each part is.", "Features"),
+    "walls": ("The walls | Thoughtner", "What the Thoughtner platform keeps its agents away from, what it collects, and how far along each protection is.", "The walls"),
     "terms": ("Terms of use | Thoughtner", "Terms of use for the Thoughtner website.", None),
     "privacy": ("Privacy | Thoughtner", "What the Thoughtner website collects and what it does with it.", None),
 }
