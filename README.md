@@ -1,6 +1,6 @@
 # Thoughtner public site (thoughtner.com)
 
-Version 0.27 · December 18, 2026 · Built with Claude for Quintin Lee. The app itself lives at thoughtner.ai and is a separate project: nothing here touches it.
+Version 0.28 · December 18, 2026 · Built with Claude for Quintin Lee. The app itself lives at thoughtner.ai and is a separate project: nothing here touches it.
 
 ## What is here
 - `src/` page bodies, one file per page, plus the shared head and scripts. Seventeen pages: Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Institutional partnerships (with pages for education, companies and public agencies, linked from the footer), Originality Optical (a coming-soon page, footer only), Self-hosting (footer only), Why pay more for less? (footer only), Roadmap (footer only), Pricing (footer only), Terms of use, Privacy.
@@ -9,7 +9,7 @@ Version 0.27 · December 18, 2026 · Built with Claude for Quintin Lee. The app 
 
 ## Rules for anyone editing (Quintin's)
 - Describe only what is built. Check the app's HANDOFF.md before claiming a capability, and tell him when a claim is ahead of the product.
-- No invented numbers, customers, testimonials or results. No prices on the site.
+- No invented numbers, customers, testimonials or results. Prices appear on Pricing and Terms only.
 - Show him a sample image before building a new page, and every change at phone, tablet and desktop width, in dark and light.
 - Never overwrite a version: raise the version number and archive the old one.
 - Milgorithm business material stays out unless he says otherwise.
@@ -20,7 +20,7 @@ Version 0.27 · December 18, 2026 · Built with Claude for Quintin Lee. The app 
 - The Privacy page describes all of this. Change that page in the same release as any change to what the site loads or sends.
 
 ## Not done
-- Terms and Privacy are drafts. They carry "to be confirmed" marks (legal entity, governing state) and need his attorney's review before launch.
+- Terms and Privacy are in force from December 18, 2026. No attorney has reviewed them.
 - The early-access form relies on Netlify Forms (Claude's choice, unconfirmed). Not tested on a live deploy.
 - No About page: what it says about him and the company is his to decide.
 - The intro plays on every visit to the home page. "Once per visit" is not built: he has not ruled on it.

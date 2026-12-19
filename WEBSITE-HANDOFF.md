@@ -1,12 +1,12 @@
 # Thoughtner website: handoff
 
-Version 1.0 · December 18, 2026 · Built with Claude for Quintin Lee.
+Version 1.1 · December 18, 2026 (1.0 is in the history, at site v0.27) · Built with Claude for Quintin Lee.
 
 For the next agent working on thoughtner.com. It overlaps `README.md`: the README says what the site is and how it is laid out; this file adds Quintin's rules, the current state, and what is open. It replaces nothing. It sits in the repository root and is not published (Netlify serves `public/` only).
 
 ## 1. Where things stand
 
-- Live: https://thoughtner.com, site v0.27, 17 pages. Repository `Milgorithm/Thoughtnersite`, branch `main`. Netlify publishes `public/` from `main` with no build step.
+- Live: https://thoughtner.com, site v0.28, 17 pages. Repository `Milgorithm/Thoughtnersite`, branch `main`. Netlify publishes `public/` from `main` with no build step.
 - **Sales are open.** The Pricing page's button goes to a live Stripe checkout for founding seats (section 6). Treat every change to Pricing, Terms and Privacy as a change to a page people buy from.
 - The app is a separate project (`Milgorithm/Augmentee`). Nothing here touches it. Never change the app or its files from website work.
 
@@ -79,15 +79,16 @@ He has "minor visual issues" with the current site that he has not listed yet. A
 1. **The two tablet screens on Pricing do not match.** The first shows the whole beta workspace; the second shows a card only. He wants both to show the whole workspace, captured fresh so each section is complete. The beta workspace's code is not in either repository yet, so it cannot be run and captured: it needs his capture, or the code pushed.
 2. The first tablet's image has a mouse cursor on the map, and the app's footer line overlaps the bottom of the analysis card.
 3. On phones the tablets show the desktop image shrunk. Phone-width captures would read better.
-4. The footer has both "Pricing" and "Early access", and both lead to the same page.
+4. Done in v0.28: the footer is a brand block and four columns (`FOOT` in `build.py`), with the wordmark in a band of its own. He asked to keep every link, so "Early access" is the button and "Pricing" a column link.
 5. Home marks Thought Credits "in development"; the Roadmap marks them "next".
 6. Pricing says "No agents in it yet" beside a screen that shows "Automated analysis".
 7. The Roadmap does not mention the prototype or the founding-member benefits.
 
 ## 8. Open decisions, his to make
 
-- The refund and cancelling rule. The Terms read "to be confirmed".
-- The Terms and Privacy pages carry a banner: a draft, not reviewed by an attorney, not in force. The governing state is also "to be confirmed".
+- Settled in v0.28: refunds step down (all before the workspace is ready, 75 percent on days 1 to 14, 50 percent on days 15 to 30, none after), monthly billing starts automatically after an email at least 14 days ahead, the law is Virginia's, and Terms and Privacy are in force from December 18, 2026. No attorney has reviewed them.
+- Open: a required consent box at checkout for the automatic billing. Not added.
+- Open: the AI email, beta@thoughtner.com, on the mail service. The domain is added there; its mail records are not in Netlify yet. Until it works, every address on the site stays beta@thoughtner.ai.
 - Whether beta@thoughtner.ai receives mail. Not confirmed.
 - Whether March 1, 2027, his target for the full beta, appears anywhere public. The Roadmap says "No dates. On purpose."
 - People data: his records limit it to people in public roles, pending his approval. Pricing says "who is named with it" and no more.

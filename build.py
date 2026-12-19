@@ -33,9 +33,20 @@ def header(cur):
 <button class="bur" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></nav></header>
 <div class="dw" id="drawer"><div class="dw-bg"></div><div class="dw-p" role="dialog" aria-label="Menu"><button class="x" type="button" aria-label="Close menu">×</button>{links(cur, MENU)}<a class="go" href="{ea}">Early access</a></div></div>
 '''
+FOOT = (  # footer columns: heading, then (page, link text)
+    ("Platform", (("how-it-works", "How it works"), ("features", "Features"), ("walls", "The walls"), ("self-hosting", "Self-hosting"), ("roadmap", "Roadmap"))),
+    ("Why Thoughtner", (("thoughtner-vs-agent", "Thoughtner vs. agent"), ("philosophy", "Philosophy"), ("why-pay-more-for-less", "Why pay more for less?"), ("originality-optical", "Originality Optical: <span>coming soon</span>"))),
+    ("Partnerships", (("partnerships", "Institutional partnerships"), ("partnerships-education", "Education"), ("partnerships-corporate", "Corporate"), ("partnerships-government", "Government"))),
+    ("Company", (("pricing", "Pricing"), ("contact", "Contact"), ("terms", "Terms of use"), ("privacy", "Privacy"))),
+)
 def footer(cur):
     ea = "pricing.html"
-    return f'''<footer><div class="big" aria-hidden="true"><i>Thought</i><b>[ner]</b></div><div class="c"><div class="fg"><div>{WM}<p class="ft">Your thought partner</p><p class="duo"><i>The art of thinking.</i> <b><span aria-hidden="true">[</span>The science of AI.<span aria-hidden="true">]</span></b></p></div><nav class="fpar" aria-label="Institutional partnerships">{"".join(f'<a{" class=\"h\"" if k == "partnerships" else ""} href="{href(k)}"{" aria-current=\"page\"" if k == cur else ""}>{lab}</a>' for k, lab in (("partnerships", "Institutional partnerships"), ("partnerships-education", "Education"), ("partnerships-corporate", "Corporate"), ("partnerships-government", "Government")))}</nav><nav class="fl" aria-label="Footer">{links(cur, MENU[1:] + ["originality-optical", "self-hosting", "why-pay-more-for-less", "roadmap", "pricing", "terms", "privacy"])}<a href="mailto:beta@thoughtner.ai">Contact</a><a href="{ea}">Early access</a></nav></div><div class="fb"><span>© 2026 Thoughtner. All rights reserved.</span><span class="co">A Milgorithm Technologies platform</span><span>Switching the currency of AI execution from money to cognition.</span></div></div></footer>
+    def item(k, lab):
+        if k == "contact": return f'<li><a href="mailto:beta@thoughtner.ai">{lab}</a></li>'
+        here = ' aria-current="page"' if k == cur else ""
+        return f'<li><a href="{href(k)}"{here}>{lab}</a></li>'
+    cols = "".join(f'<div class="fcol"><h2>{h}</h2><ul>{"".join(item(k, lab) for k, lab in ls)}</ul></div>' for h, ls in FOOT)
+    return f'''<footer><div class="c"><div class="ftop"><div class="fbrand">{WM}<p class="ft">Your thought partner</p><p class="duo"><i>The art of thinking.</i> <b><span aria-hidden="true">[</span>The science of AI.<span aria-hidden="true">]</span></b></p><p class="fsay">Switching the currency of AI execution from money to cognition.</p><a class="fpill" href="{ea}"><i aria-hidden="true"></i>Early access<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div><nav class="fcols" aria-label="Footer">{cols}</nav></div><div class="fword" aria-hidden="true"><p><i>Thought</i><b><span>[</span>ner<span>]</span></b></p></div><div class="fbase"><span>© 2026 Thoughtner. All rights reserved.</span><span>A Milgorithm Technologies platform</span></div></div></footer>
 '''
 head = (SRC / "_head.html").read_text(); tail = (SRC / "_footer_scripts.html").read_text()
 for key, (title, desc, _) in PAGES.items():
