@@ -1,6 +1,6 @@
 # Thoughtner website: handoff
 
-Version 1.2 · December 18, 2026 (1.0 and 1.1 are in the history) · Built with Claude for Quintin Lee.
+Version 1.3 · December 18, 2026 (earlier versions are in the history) · Built with Claude for Quintin Lee.
 
 For the next agent working on thoughtner.com. It overlaps `README.md`: the README says what the site is and how it is laid out; this file adds Quintin's rules, the current state, and what is open. It replaces nothing. It sits in the repository root and is not published (Netlify serves `public/` only).
 
@@ -70,7 +70,7 @@ Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Insti
 - Account: Milgorithm Technologies, live mode. Other products on the account belong to other work and must not be touched.
 - Product `prod_VppoulRg4bUBTj`. One-time $399 price `price_1UoA8WHsbAXV5Uar3X6kFXWk`. Monthly $399 price `price_1UoA8XHsbAXV5UarFtUrkbg0` (for billing from the Beta release; nobody is on it).
 - Checkout link `plink_1UoAETHsbAXV5UarMEWV8nWW`, capped at 50 payments, with Quintin as the seller (the account's Managed Payments default is switched off for this link only). No sales tax is collected: a question for his accountant.
-- Branding: the Stripe account's colours are Thoughtner's (`#4c1d95`, `#7c3aed`) and the product carries the icon. Branding is account-wide, so it also shows on the account's other products. The account icon must be uploaded in the Stripe dashboard.
+- Branding: the Stripe account's colours are Thoughtner's (`#4c1d95`, `#7c3aed`) and checkout has a dark background (`#0c0a10`) so the transparent white logo he chose shows. The product image is that logo, `public/assets/img/thoughtner-logo-on-dark.png`: do not move or rename the file. Branding is account-wide, so it also shows on the account's other products. The account icon must be uploaded in the Stripe dashboard.
 - Customer portal: configuration `bpc_1UoCJIHsbAXV5UarWO5HhVLL`, "Thoughtner members", the account's default. Members can update their payment method, see invoices and cancel at the end of the period. Nothing on the site links to it yet.
 - Charging anyone, refunding anyone, or starting monthly billing happens only on his word.
 
