@@ -1,6 +1,6 @@
 # Thoughtner website: handoff
 
-Version 1.1 · December 18, 2026 (1.0 is in the history, at site v0.27) · Built with Claude for Quintin Lee.
+Version 1.2 · December 18, 2026 (1.0 and 1.1 are in the history) · Built with Claude for Quintin Lee.
 
 For the next agent working on thoughtner.com. It overlaps `README.md`: the README says what the site is and how it is laid out; this file adds Quintin's rules, the current state, and what is open. It replaces nothing. It sits in the repository root and is not published (Netlify serves `public/` only).
 
@@ -70,6 +70,8 @@ Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Insti
 - Account: Milgorithm Technologies, live mode. Other products on the account belong to other work and must not be touched.
 - Product `prod_VppoulRg4bUBTj`. One-time $399 price `price_1UoA8WHsbAXV5Uar3X6kFXWk`. Monthly $399 price `price_1UoA8XHsbAXV5UarFtUrkbg0` (for billing from the Beta release; nobody is on it).
 - Checkout link `plink_1UoAETHsbAXV5UarMEWV8nWW`, capped at 50 payments, with Quintin as the seller (the account's Managed Payments default is switched off for this link only). No sales tax is collected: a question for his accountant.
+- Branding: the Stripe account's colours are Thoughtner's (`#4c1d95`, `#7c3aed`) and the product carries the icon. Branding is account-wide, so it also shows on the account's other products. The account icon must be uploaded in the Stripe dashboard.
+- Customer portal: configuration `bpc_1UoCJIHsbAXV5UarWO5HhVLL`, "Thoughtner members", the account's default. Members can update their payment method, see invoices and cancel at the end of the period. Nothing on the site links to it yet.
 - Charging anyone, refunding anyone, or starting monthly billing happens only on his word.
 
 ## 7. Open visual items
@@ -87,8 +89,8 @@ He has "minor visual issues" with the current site that he has not listed yet. A
 ## 8. Open decisions, his to make
 
 - Settled in v0.28: refunds step down (all before the workspace is ready, 75 percent on days 1 to 14, 50 percent on days 15 to 30, none after), monthly billing starts automatically after an email at least 14 days ahead, the law is Virginia's, and Terms and Privacy are in force from December 18, 2026. No attorney has reviewed them.
-- Open: a required consent box at checkout for the automatic billing. Not added.
-- Open: the AI email, beta@thoughtner.com, on the mail service. The domain is added there; its mail records are not in Netlify yet. Until it works, every address on the site stays beta@thoughtner.ai.
+- Done: checkout has a required consent box for the automatic monthly billing, and its wording matches the Terms.
+- Open: the AI email, beta@thoughtner.com, on the mail service. The eight mail records are in Netlify DNS and receiving is verified; sending was still being confirmed on December 18. All mail to thoughtner.com is forwarded to beta@thoughtner.ai until he approves what the AI may say. Until then every address on the site stays beta@thoughtner.ai.
 - Whether beta@thoughtner.ai receives mail. Not confirmed.
 - Whether March 1, 2027, his target for the full beta, appears anywhere public. The Roadmap says "No dates. On purpose."
 - People data: his records limit it to people in public roles, pending his approval. Pricing says "who is named with it" and no more.
