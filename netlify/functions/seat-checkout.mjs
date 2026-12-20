@@ -66,7 +66,10 @@ export default async (req) => {
   if (!verify(raw, req.headers.get("stripe-signature"), process.env.STRIPE_WEBHOOK_SECRET)) return new Response("Bad signature", { status: 400 });
   const event = JSON.parse(raw);
   const s = event.data?.object;
-  if (event.type !== "checkout.session.completed" || s?.payment_link !== SEAT_LINK || s?.payment_status !== "paid") return new Response("Ignored", { status: 200 });
+  // Card payments arrive paid with "completed". Bank payments arrive unpaid with "completed" and paid days later
+  // with "async_payment_succeeded" (Quintin allowed card and bank, December 20, 2026, 11:59 AM). Each seat is emailed once.
+  const PAID_EVENTS = ["checkout.session.completed", "checkout.session.async_payment_succeeded"];
+  if (!PAID_EVENTS.includes(event.type) || s?.payment_link !== SEAT_LINK || s?.payment_status !== "paid") return new Response("Ignored", { status: 200 });
   const key = process.env.MAILKITE_API_KEY;
   const ref = { "X-Entity-Ref-ID": s.id };
   const buyer = s.customer_details?.email;
