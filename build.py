@@ -9,7 +9,7 @@ PAGES = {  # file: (browser title, description, shown in top menu as)
     "philosophy": ("Philosophy | Thoughtner", "Easier is everywhere. We built for rewarding.", "Philosophy"),
     "features": ("Features | Thoughtner", "What is on the Thoughtner platform, and how far along each part is.", "Features"),
     "walls": ("The walls | Thoughtner", "What the Thoughtner platform keeps its agents away from, what it collects, and how far along each protection is.", "The walls"),
-    "partnerships": ("Institutional partnerships | Thoughtner", "For universities, companies and public agencies that want original work back: what a partnership with Thoughtner would look like, and what the platform can show today.", None),
+    "partnerships": ("Institutional partnerships | Thoughtner", "For think tanks, newsrooms, research institutes and consultancies that want original work back: what a partnership with Thoughtner would look like, and what the platform can show today.", None),
     "partnerships-education": ("For education | Thoughtner", "For programs deciding which AI tools to permit: how Thoughtner makes a student think first, and what a reviewer can check for itself.", None),
     "partnerships-corporate": ("For companies | Thoughtner", "For teams whose work has started to read like everyone else's: a research platform that has the team take a position first.", None),
     "partnerships-government": ("For public agencies | Thoughtner", "For analysts whose recommendations carry a signature: what Thoughtner holds them to, and where the platform stands today.", None),
