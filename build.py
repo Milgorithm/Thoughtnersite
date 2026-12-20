@@ -18,6 +18,7 @@ PAGES = {  # file: (browser title, description, shown in top menu as)
     "why-pay-more-for-less": ("Why pay more for less? | Thoughtner", "Thoughtner costs more than a general assistant and does less of your work. The honest answer to why anyone would pay for that.", None),
     "roadmap": ("Roadmap | Thoughtner", "What Thoughtner has built, what comes next and what is only planned. Each item carries its real status, and there are no dates.", None),
     "pricing": ("Pricing | Thoughtner", "One price and no tiers. Fifty founding seats at a locked monthly price, and what comes with a seat, each part marked with its real status.", None),
+    "founder": ("About the founder | Thoughtner", "Who built Thoughtner and why: Quintin Lee, and the problem the platform grows out of.", None),
     "terms": ("Terms of use | Thoughtner", "Terms of use for the Thoughtner website.", None),
     "privacy": ("Privacy | Thoughtner", "What the Thoughtner website collects and what it does with it.", None),
 }
@@ -37,7 +38,7 @@ FOOT = (  # footer columns: heading, then (page, link text)
     ("Platform", (("how-it-works", "How it works"), ("features", "Features"), ("walls", "The walls"), ("self-hosting", "Self-hosting"), ("roadmap", "Roadmap"))),
     ("Why Thoughtner", (("thoughtner-vs-agent", "Thoughtner vs. agent"), ("philosophy", "Philosophy"), ("why-pay-more-for-less", "Why pay more for less?"), ("originality-optical", "Originality Optical: <span>coming soon</span><small>Does an AI add to your thinking, or stand in for it?</small>"))),
     ("Partnerships", (("partnerships", "Institutional partnerships"), ("partnerships-education", "Education"), ("partnerships-corporate", "Corporate"), ("partnerships-government", "Government"))),
-    ("Company", (("pricing", "Pricing"), ("contact", "Contact"), ("terms", "Terms of use"), ("privacy", "Privacy"))),
+    ("Company", (("pricing", "Pricing"), ("founder", "About the founder"), ("contact", "Contact"), ("terms", "Terms of use"), ("privacy", "Privacy"))),
 )
 def footer(cur):
     ea = "pricing.html"

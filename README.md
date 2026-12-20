@@ -3,7 +3,7 @@
 Version 0.30 (draft, not published) · December 20, 2026 · Built with Claude for Quintin Lee. The app itself lives at thoughtner.ai and is a separate project: nothing here touches it.
 
 ## What is here
-- `src/` page bodies, one file per page, plus the shared head and scripts. Seventeen pages: Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Institutional partnerships (with pages for education, companies and public agencies, linked from the footer), Originality Optical (a coming-soon page, footer only), Self-hosting (footer only), Why pay more for less? (footer only), Roadmap (footer only), Pricing (footer only), Terms of use, Privacy.
+- `src/` page bodies, one file per page, plus the shared head and scripts. Eighteen pages: Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Institutional partnerships (with pages for education, companies and public agencies, linked from the footer), Originality Optical (a coming-soon page, footer only), Self-hosting (footer only), Why pay more for less? (footer only), Roadmap (footer only), Pricing (footer only), About the founder (footer only, v0.30 draft), Terms of use, Privacy.
 - `build.py` puts the shared header and footer around each body and writes `public/`. Run `python3 build.py` after any change.
 - `public/` the finished site. Netlify publishes this folder (`netlify.toml`). No build step is needed on Netlify.
 
@@ -22,7 +22,6 @@ Version 0.30 (draft, not published) · December 20, 2026 · Built with Claude fo
 ## Not done
 - Terms and Privacy are in force from December 18, 2026. No attorney has reviewed them.
 - The early-access form relies on Netlify Forms (Claude's choice, unconfirmed). Not tested on a live deploy.
-- No About page: what it says about him and the company is his to decide.
 - The intro plays on every visit to the home page. "Once per visit" is not built: he has not ruled on it.
 
 - `WEBSITE-HANDOFF.md` rules, current state and open items for the next person or agent. `tools/check.py` the layout check run before each publish. Neither is published.
