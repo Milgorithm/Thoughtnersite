@@ -1,12 +1,12 @@
 # Thoughtner website: handoff
 
-Version 1.6 · December 20, 2026 (earlier versions are in the history) · Built with Claude for Quintin Lee.
+Version 1.7 · December 20, 2026 (earlier versions are in the history) · Built with Claude for Quintin Lee.
 
 For the next agent working on thoughtner.com. It overlaps `README.md`: the README says what the site is and how it is laid out; this file adds Quintin's rules, the current state, and what is open. It replaces nothing. It sits in the repository root and is not published (Netlify serves `public/` only).
 
 ## 1. Where things stand
 
-- Live: https://thoughtner.com, site v0.29, 17 pages. Repository `Milgorithm/Thoughtnersite`, branch `main`. Netlify publishes `public/` from `main` with no build step.
+- Live: https://thoughtner.com, site v0.30, 19 pages. Repository `Milgorithm/Thoughtnersite`, branch `main`. Netlify publishes `public/` from `main` with no build step.
 - **Sales are open.** The Pricing page's button goes to a live Stripe checkout for founding seats (section 6). Treat every change to Pricing, Terms and Privacy as a change to a page people buy from.
 - The app is a separate project (`Milgorithm/Augmentee`). Nothing here touches it. Never change the app or its files from website work.
 
@@ -86,9 +86,9 @@ He has "minor visual issues" with the current site that he has not listed yet. A
 6. Pricing says "No agents in it yet" beside a screen that shows "Automated analysis".
 7. The Roadmap does not mention the prototype or the founding-member benefits.
 
-## 7a. Draft v0.30 (branch `draft-v0.30`, NOT published)
+## 7a. What v0.30 changed (published December 20, 2026)
 
-Live is v0.29 on `main`. The draft holds, awaiting his word to publish:
+Published on his word (10:45 AM), together with the Stripe checkout wording. The branch `draft-v0.30` was merged by fast-forward and can be ignored. v0.30 holds:
 
 - Home: "Already built. Held to standard" with two real screens captured from the app's `thoughtner-beta` branch (Impediments to thought, User Generated Knowledge).
 - Home and The walls: his December 20 rule that Rede can read Ideation Pad files once they pass the Sanitation Station (the Pad itself stays unseen). Marked "designed, not built": the app still blocks Rede from every Pad file. Open: on passing the station or only after Keep; whether Feed Notes follow the same rule.
@@ -98,8 +98,9 @@ Live is v0.29 on `main`. The draft holds, awaiting his word to publish:
 - Pricing (his "Edit 18"): the right card reads "[ seats 51–100 ]"; the line under the cards credits the payment as Month 1, names March 1, 2027 as the beta target and March 31, 2027 as a refund backstop; a "Ledger of Opening" receipt (`#ledger-of-opening`, rows open a note) carries the dated milestones; the seats block shows parity pricing and reassignment up to once a quarter; an "own workspace, own database" block sits under "What comes with the seat".
 - Pricing (his "Edit 19"): "[02] A founding seat" now lists only what the first 50 get (price lock, the open-ended beta, input on what opens next, the desktop fee waiver), followed by "What every seat includes" (three cards). The prototype within 7 days is gone from Pricing; the newsletter moved to the Roadmap as a planned item. Checked in Stripe on December 20: the checkout link has no completed payments, so no buyer holds the old offer. The Terms still describe the prototype and time refunds from it.
 - His rulings, December 20 (10:35 AM message and an answer card): the March 1, 2027 target is public; refunds are "available on request", never worded as automatic or mandated; a full refund any time before the beta opens for the member, including if it is still not open on March 31, 2027; no refund once it opens (cancelling stops future charges); the $399 is one payment, not a monthly charge before the beta, and covers the first month; initial domains are not named ("Domain 1" stays unnamed); partnerships are called "Thoughtnerships" in visible copy (file names and addresses keep `partnerships`); the founder-background line is left out.
-- Terms section 4 rewritten to those rulings (the prototype and the stepped refunds are gone; "When the beta opens" added) and the in-force date set to December 20, 2026: **set it to the day of publishing.** The Roadmap's "No dates" section became "One date. On purpose." pointing to the ledger.
-- Still open after those rulings: the checkout consent box in Stripe still describes the old billing timing (monthly billing now starts after the first 30 days of the beta) and changes only on his word; Terms do not cover institutional seats (holding, naming, reassigning); Home says freed seats go "in order" while Terms section 3 says "in any order"; "Why pay more for less?" still says "Gates you cannot skip" while Home sells a paid skip. For his attorney: the new section 4.
+- Terms section 4 rewritten to those rulings (the prototype and the stepped refunds are gone; "When the beta opens" added) and the in-force date set to December 20, 2026, the day it was published. The Roadmap's "No dates" section became "One date. On purpose." pointing to the ledger.
+- Stripe checkout link updated on his word at publishing (December 20, 10:45 AM): the text above the pay button, the required consent box and the confirmation message now match Terms section 4 (no prototype; first month covered from the beta opening; monthly billing after that month; refund on request until the beta opens). Product, prices, cap and seller setting unchanged.
+- Still open: Terms do not cover institutional seats (holding, naming, reassigning); Home says freed seats go "in order" while Terms section 3 says "in any order"; "Why pay more for less?" still says "Gates you cannot skip" while Home sells a paid skip. For his attorney: the new section 4.
 - His brief asked to state that the UI and agents are built. Status labels were NOT loosened: sign-in, Thought Credits, paid skips and live sources are not built, and Rede cannot call a research tool yet. The ledger's first line says screens, gates and the agents' rules are built, on sample data. The brief's "GUARANTEE" stamp reads "REFUND" (his earlier rule against guarantee wording). The workspace block leaves out the brief's field-level switches and cell-by-cell history, which could not be confirmed.
 - Held out: his brief's line that the four fields reflect the founder's background. His record shows no journalism. Add it, and its link to the founder page, once he confirms the wording.
 - New page `founder.html` (About the founder, footer, Company column), on the layout of the founder block of his research site, in Thoughtner's colours. Photo: `public/assets/img/quintin-lee.webp`, from his cut-out original. The Service line reads "A career in Army Intelligence and Information Operations": his wording, given December 20, 2026 at 10:07 AM after the conflict with his earlier rule on public copy was raised. The brief's further phrase about leading an organization inside a named kind of Army unit stays out unless he asks for it. The bio paragraph matches it, on his word at 10:10 AM: "his U.S. Army career in intelligence and information operations".
