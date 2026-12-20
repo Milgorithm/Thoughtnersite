@@ -9,7 +9,7 @@ PAGES = {  # file: (browser title, description, shown in top menu as)
     "philosophy": ("Philosophy | Thoughtner", "Easier is everywhere. We built for rewarding.", "Philosophy"),
     "features": ("Features | Thoughtner", "What is on the Thoughtner platform, and how far along each part is.", "Features"),
     "walls": ("The walls | Thoughtner", "What the Thoughtner platform keeps its agents away from, what it collects, and how far along each protection is.", "The walls"),
-    "partnerships": ("Institutional partnerships | Thoughtner", "For think tanks, newsrooms, research institutes and consultancies that want original work back: what a partnership with Thoughtner would look like, and what the platform can show today.", None),
+    "partnerships": ("Institutional Thoughtnerships | Thoughtner", "For think tanks, newsrooms, research institutes and consultancies that want original work back: what a Thoughtnership would look like, and what the platform can show today.", None),
     "partnerships-think-tanks": ("For think tanks | Thoughtner", "For fellows and analysts whose briefs carry a signature: what Thoughtner holds them to, and where the platform stands today.", None),
     "partnerships-journalism": ("For journalism | Thoughtner", "For reporters and editors who answer for what runs: how Thoughtner keeps the judgment with the newsroom, and where the platform stands today.", None),
     "partnerships-research": ("For researchers | Thoughtner", "For institutes and labs deciding how AI fits their work: how Thoughtner makes a researcher think first, and what a reviewer can check for itself.", None),
@@ -17,7 +17,7 @@ PAGES = {  # file: (browser title, description, shown in top menu as)
     "originality-optical": ("Originality Optical: coming soon | Thoughtner", "Coming soon: a set of questions for telling whether an AI platform adds to a person's thinking or stands in for it.", None),
     "self-hosting": ("Self-hosting | Thoughtner", "Self-hosting, the Thoughtner way: the thinking runs in your own head. The platform itself is hosted by us, with no on-premise install.", None),
     "why-pay-more-for-less": ("Why pay more for less? | Thoughtner", "Thoughtner costs more than a general assistant and does less of your work. The honest answer to why anyone would pay for that.", None),
-    "roadmap": ("Roadmap | Thoughtner", "What Thoughtner has built, what comes next and what is only planned. Each item carries its real status, and there are no dates.", None),
+    "roadmap": ("Roadmap | Thoughtner", "What Thoughtner has built, what comes next and what is only planned. Each item carries its real status. One date is public: the beta target, March 1, 2027.", None),
     "pricing": ("Pricing | Thoughtner", "One price and no tiers. Fifty founding seats at a locked monthly price, and what comes with a seat, each part marked with its real status.", None),
     "founder": ("About the founder | Thoughtner", "Who built Thoughtner and why: Quintin Lee, and the problem the platform grows out of.", None),
     "terms": ("Terms of use | Thoughtner", "Terms of use for the Thoughtner website.", None),
@@ -38,7 +38,7 @@ def header(cur):
 FOOT = (  # footer columns: heading, then (page, link text)
     ("Platform", (("how-it-works", "How it works"), ("features", "Features"), ("walls", "The walls"), ("self-hosting", "Self-hosting"), ("roadmap", "Roadmap"))),
     ("Why Thoughtner", (("thoughtner-vs-agent", "Thoughtner vs. agent"), ("philosophy", "Philosophy"), ("why-pay-more-for-less", "Why pay more for less?"), ("originality-optical", "Originality Optical: <span>coming soon</span><small>Does an AI add to your thinking, or stand in for it?</small>"))),
-    ("Partnerships", (("partnerships", "Institutional partnerships"), ("partnerships-think-tanks", "Think tanks"), ("partnerships-journalism", "Journalism"), ("partnerships-research", "Research"), ("partnerships-consulting", "Consulting"))),
+    ("Thoughtnerships", (("partnerships", "Institutional Thoughtnerships"), ("partnerships-think-tanks", "Think tanks"), ("partnerships-journalism", "Journalism"), ("partnerships-research", "Research"), ("partnerships-consulting", "Consulting"))),
     ("Company", (("pricing", "Pricing"), ("founder", "About the founder"), ("contact", "Contact"), ("terms", "Terms of use"), ("privacy", "Privacy"))),
 )
 def footer(cur):
