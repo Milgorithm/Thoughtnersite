@@ -1,6 +1,6 @@
 # Thoughtner website: handoff
 
-Version 1.4 · December 20, 2026 (earlier versions are in the history) · Built with Claude for Quintin Lee.
+Version 1.5 · December 20, 2026 (earlier versions are in the history) · Built with Claude for Quintin Lee.
 
 For the next agent working on thoughtner.com. It overlaps `README.md`: the README says what the site is and how it is laid out; this file adds Quintin's rules, the current state, and what is open. It replaces nothing. It sits in the repository root and is not published (Netlify serves `public/` only).
 
@@ -85,6 +85,17 @@ He has "minor visual issues" with the current site that he has not listed yet. A
 5. Home marks Thought Credits "in development"; the Roadmap marks them "next".
 6. Pricing says "No agents in it yet" beside a screen that shows "Automated analysis".
 7. The Roadmap does not mention the prototype or the founding-member benefits.
+
+## 7a. Draft v0.30 (branch `draft-v0.30`, NOT published)
+
+Live is v0.29 on `main`. The draft holds, awaiting his word to publish:
+
+- Home: "Already built. Held to standard" with two real screens captured from the app's `thoughtner-beta` branch (Impediments to thought, User Generated Knowledge).
+- Home and The walls: his December 20 rule that Rede can read Ideation Pad files once they pass the Sanitation Station (the Pad itself stays unseen). Marked "designed, not built": the app still blocks Rede from every Pad file. Open: on passing the station or only after Keep; whether Feed Notes follow the same rule.
+- Institutional partnerships: hero and [01] reframed to four examples (think tanks, journalism, research, consulting) in a 2x2 grid, and an institutional seats block (5 per institution in the founding phase, 10 at 100), marked "not built". Cards carry no links: the four pages do not exist. Education, Corporate and Public agencies are unchanged and still in the footer. Open: keep, rework or remove them; $399 per seat for all 100 vs. $499 after the first fifty on Pricing; the cap does not limit institutions as a group; Terms cover single seats only (attorney).
+- Held out: his brief's line that the four fields reflect the founder's background. His record shows no journalism. Add it, and its link to the founder page, once he confirms the wording.
+- New page `founder.html` (About the founder, footer, Company column), on the layout of the founder block of his research site, in Thoughtner's colours. Photo: `public/assets/img/quintin-lee.webp`, from his cut-out original. The brief's service wording ("information operations", and leading an organization inside a named kind of Army unit) is held out because his standing rules keep that background out of public copy; the draft uses his research site's wording, "A career in Army intelligence". Switch only on his word.
+- A subtle purple glow on hover for card surfaces site-wide (pointer devices only).
 
 ## 8. Open decisions, his to make
 
