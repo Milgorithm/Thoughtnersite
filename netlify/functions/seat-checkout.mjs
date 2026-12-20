@@ -8,7 +8,7 @@ import crypto from "node:crypto";
 
 const SEAT_LINK = "plink_1UoAETHsbAXV5UarMEWV8nWW"; // the founding-seat checkout link
 const FROM = "Thoughtner <beta@thoughtner.com>";
-const REPLY_TO = "beta@thoughtner.ai";
+const REPLY_TO = "beta@thoughtner.com";
 const OWNER = "quintin@milgorithm.com";
 const SEND_URL = "https://api.mailkite.dev/v1/send";
 const TOLERANCE_S = 300;
@@ -33,7 +33,7 @@ export function buyerEmail(name) {
     "Your payment of $399 is one payment, not a monthly charge before the beta. Nothing more is billed until the beta opens, targeted for March 1, 2027, and this payment covers your first month from then.",
     "After that first month it is $399 a month, the founding price, for as long as you stay a member. We will email you at least 14 days before the first monthly charge, and you can cancel any time.",
     "A full refund is available on request any time before the beta opens for you, including if it is still not open on March 31, 2027. Once it opens, this payment is your first month and is not refunded.",
-    "Reply to this email with any question. It reaches us at beta@thoughtner.ai.",
+    "Reply to this email with any question. It reaches us at beta@thoughtner.com.",
   ];
   const text = `${hi}\n\n${lines.join("\n\n")}\n\nThe Terms: https://thoughtner.com/terms\nThe Ledger of Opening: https://thoughtner.com/pricing#ledger-of-opening\n\nThoughtner\nYour thought partner\nOperated by Milgorithm Technologies LLC`;
   const p = (s, extra = "") => `<p style="margin:0 0 16px;font:16px/1.65 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#26222e${extra}">${s}</p>`;

@@ -30,7 +30,7 @@ Rules that have come up since, also his:
 - Vendor names never reach a reader. Advertise capabilities, by what they do. His words: "We advertise capabiltiies only". Social network names are fine: they are what is searched, not who supplies it.
 - "You can be specific while being general." His example: "over a billion data points".
 - Thoughtner is a "research platform", not an "app".
-- Every inquiry address on the site is beta@thoughtner.ai.
+- Every inquiry address on the site is beta@thoughtner.com.
 - Every early-access, list and beta button leads to the Pricing page.
 - The Privacy page describes outside services by role, never by name.
 - He dislikes open questions. Give him options to pick from, lead with the point, and push back with evidence. He tweaks as he goes: show each visible change at all three widths.
@@ -102,10 +102,11 @@ Published on his word (10:45 AM), together with the Stripe checkout wording. The
 - Stripe checkout link updated on his word at publishing (December 20, 10:45 AM): the text above the pay button, the required consent box and the confirmation message now match Terms section 4 (no prototype; first month covered from the beta opening; monthly billing after that month; refund on request until the beta opens). Product, prices, cap and seller setting unchanged.
 - His rulings, December 20, 10:50 AM: gates can be skipped for a tax ("Why pay more for less?" changed from "Gates you cannot skip"); freed seats go to the early-access list in the order people joined (Terms section 3 changed from "in any order"); he has no attorney, so the Terms stand on his own rulings: stop listing attorney questions as open items.
 - Context from him, not for the site (December 20, 10:59 and 11:00 AM): "domains" on the site are the source categories offered in the Runtime Execution Agreement's "Where should the sources come from?" question; never list which open first. Enforcing thought is also how he controls bandwidth: where others measure requests per second, he thinks in "TPS", with the forcing of thought steadying how many API calls run at once.
+- His ruling, December 20, 11:49 AM: every inquiry address on the site is beta@thoughtner.com (previously beta@thoughtner.ai), the seat email's Reply-To included. MailKite forwards all @thoughtner.com mail; he is setting up quintin@thoughtner.com as a MailKite mailbox to receive it.
 - His rulings, December 20, 11:18–11:32 AM:
   - The Research page's Deep Research screen uses a university AI policy question (time matters: a policy can change from one year to the next). The old thesis captures are archived on his PC.
   - Checkout also appears in the $399 founding card on Pricing; the header button reads "Take a seat" and goes to `pricing.html#take-a-seat` (the block with the button and the Terms line).
-  - After each founding-seat payment, MailKite sends two emails through `netlify/functions/seat-checkout.mjs` (address `/api/stripe-seat`, Stripe event `checkout.session.completed` on the founding link only): the buyer's "Your founding seat is held" from beta@thoughtner.com with replies to beta@thoughtner.ai, and a new-seat note to quintin@milgorithm.com. Wording comes only from the Terms.
+  - After each founding-seat payment, MailKite sends two emails through `netlify/functions/seat-checkout.mjs` (address `/api/stripe-seat`, Stripe event `checkout.session.completed` on the founding link only): the buyer's "Your founding seat is held" from beta@thoughtner.com with replies to beta@thoughtner.com, and a new-seat note to quintin@milgorithm.com. Wording comes only from the Terms.
   - A live "0 / 50 founding seats taken" grid sits in the founding card, fed by `netlify/functions/seat-count.mjs` (`/api/seats.json`): paid checkouts on the founding link, less fully refunded ones. If the count can't be read, the card says so instead of showing a number.
   - Environment variables, added by him in Netlify and never committed: MAILKITE_API_KEY, STRIPE_WEBHOOK_SECRET, STRIPE_READ_KEY (restricted: read Checkout Sessions, Payment Intents, Charges).
   - The checkout page's round icon is the Milgorithm Technologies M mark (`Milgorithm Technologies checkout icon 512.png` in his Website folder); the payment connector cannot upload files, so he sets it in the processor's branding settings.
@@ -132,8 +133,8 @@ Raised with v0.29 (Home: tax-free thought vs. a taxed paid skip, the $399 seat b
 
 - Settled in v0.28: refunds step down (all before the workspace is ready, 75 percent on days 1 to 14, 50 percent on days 15 to 30, none after), monthly billing starts automatically after an email at least 14 days ahead, the law is Virginia's, and Terms and Privacy are in force from December 18, 2026. No attorney has reviewed them.
 - Done: checkout has a required consent box for the automatic monthly billing, and its wording matches the Terms.
-- Open: the AI email, beta@thoughtner.com, on the mail service. The eight mail records are in Netlify DNS and receiving is verified; sending was still being confirmed on December 18. All mail to thoughtner.com is forwarded to beta@thoughtner.ai until he approves what the AI may say. Until then every address on the site stays beta@thoughtner.ai.
-- Whether beta@thoughtner.ai receives mail. Not confirmed.
+- Open: the AI email, beta@thoughtner.com, on the mail service. Sending from thoughtner.com was confirmed on December 20 (a test reached quintin@milgorithm.com). A MailKite rule forwards all mail to any @thoughtner.com address to beta@thoughtner.ai; on his word it moves to quintin@thoughtner.com once that MailKite mailbox exists, with a separate rule keeping quintin@thoughtner.com's own mail in the mailbox so it cannot loop.
+- Whether beta@thoughtner.ai receives mail (it is where thoughtner.com mail is forwarded today). Not confirmed.
 - Whether March 1, 2027, his target for the full beta, appears anywhere public. The Roadmap says "No dates. On purpose."
 - People data: his records limit it to people in public roles, pending his approval. Pricing says "who is named with it" and no more.
 - Facebook and Threads: his records list them beside the six networks named on Pricing. Add them once confirmed.
