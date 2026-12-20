@@ -588,3 +588,15 @@ html.mo .fc.rv,html.mo .seat.rv,html.mo .rsv.rv,html.mo .abf-pn.rv,html.mo .tt9l
 .sl-g li{aspect-ratio:1;border:1px solid #a78bfa80;border-radius:5px;background:transparent;transition:background .4s,box-shadow .4s}
 .sl-g li.on{background:#7c3aed;border-color:#7c3aed;box-shadow:0 0 10px #a78bfa66}
 .sl-s{font-family:TM;font-size:.72rem!important;letter-spacing:.04em;color:var(--eye)!important}
+
+/* v0.31: pre-sale coming soon (Quintin, December 20, 2026, 12:24 PM) */
+.soon{font-family:TM;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:inline-flex;align-items:center;gap:10px;align-self:flex-start;margin-top:6px;padding:12px 18px;border:1px solid #a78bfa66;border-radius:999px;position:relative;overflow:hidden}
+.soon::before{content:"";width:8px;height:8px;border-radius:50%;background:#a78bfa;box-shadow:0 0 0 0 #a78bfa99;animation:soon-ping 2.4s ease-out infinite}
+.soon span{color:var(--white)}
+.soon em{font-style:normal;background:linear-gradient(90deg,#7c3aed 0%,#c4b5fd 30%,#f4eeff 50%,#c4b5fd 70%,#7c3aed 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:soon-sheen 3.2s linear infinite}
+.vend .soon-lg{display:inline-flex;font-size:.9rem;margin:0 auto 22px;max-width:none;color:var(--muted);line-height:1}
+.soonlive .sl-g li{animation:sl-wave 3.6s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes sl-wave{0%,55%,100%{background:transparent;border-color:#a78bfa80;box-shadow:none}18%{background:#7c3aed;border-color:#7c3aed;box-shadow:0 0 12px #a78bfa88}}
+@keyframes soon-sheen{from{background-position:110% 0}to{background-position:-110% 0}}
+@keyframes soon-ping{0%{box-shadow:0 0 0 0 #a78bfa99}70%,100%{box-shadow:0 0 0 10px #a78bfa00}}
+@media (prefers-reduced-motion:reduce){.soonlive .sl-g li,.soon em,.soon::before{animation:none}.soon em{color:#a78bfa;background:none}}
