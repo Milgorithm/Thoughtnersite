@@ -59,3 +59,15 @@
       .catch(function () { msg.textContent = "That didn't go through. Please try again."; });
   });
 })();
+
+// v0.31: live founding-seat count (Pricing). The count comes from /api/seats.json.
+(function () {
+  var box = document.querySelector("[data-seats]"); if (!box) return;
+  var n = box.querySelector("[data-n]"), s = box.querySelector("[data-s]"), cells = box.querySelectorAll(".sl-g li");
+  fetch("/api/seats.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) {
+    if (!j || !j.ok) throw 0;
+    n.textContent = j.taken;
+    for (var i = 0; i < cells.length; i++) cells[i].classList.toggle("on", i < j.taken);
+    s.textContent = j.taken >= j.total ? "[ Live ] All 50 founding seats are taken." : "[ Live ] Counts each completed payment. " + (j.total - j.taken) + " left.";
+  }).catch(function () { s.textContent = "[ Live ] The count is unavailable right now."; });
+})();

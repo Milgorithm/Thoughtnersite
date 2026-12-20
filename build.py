@@ -28,12 +28,12 @@ href = lambda k: "./" if k == "index" else k + ".html"
 def links(cur, keys): return "".join(f'<a href="{href(k)}"{" aria-current=\"page\"" if k == cur else ""}>{PAGES[k][2] or PAGES[k][0].split(" |")[0]}</a>' for k in keys)
 MENU = [k for k, v in PAGES.items() if v[2]]
 def header(cur):
-    ea = "pricing.html"
+    ea = "pricing.html#take-a-seat"
     return f'''<header><nav class="nav" aria-label="Primary"><div class="l"><a class="mk" href="./" aria-label="Thoughtner home"><img class="dk-i" src="assets/img/thoughtner-app-icon.png" alt="" width="40" height="40"><img class="lt-i" src="assets/img/thoughtner-app-icon-purple.png" alt="" width="40" height="40"><span><span style="font-size:22px;display:block">{WM}</span><small>Your thought partner</small></span></a><div class="links">{links(cur, MENU)}</div></div>
-<div style="display:flex;align-items:center"><a class="cta" href="{ea}">Early access</a>
+<div style="display:flex;align-items:center"><a class="cta" href="{ea}">Take a seat</a>
 <button class="tg" type="button" aria-label="Switch between dark and light"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
 <button class="bur" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></nav></header>
-<div class="dw" id="drawer"><div class="dw-bg"></div><div class="dw-p" role="dialog" aria-label="Menu"><button class="x" type="button" aria-label="Close menu">×</button>{links(cur, MENU)}<a class="go" href="{ea}">Early access</a></div></div>
+<div class="dw" id="drawer"><div class="dw-bg"></div><div class="dw-p" role="dialog" aria-label="Menu"><button class="x" type="button" aria-label="Close menu">×</button>{links(cur, MENU)}<a class="go" href="{ea}">Take a seat</a></div></div>
 '''
 FOOT = (  # footer columns: heading, then (page, link text)
     ("Platform", (("how-it-works", "How it works"), ("features", "Features"), ("walls", "The walls"), ("self-hosting", "Self-hosting"), ("roadmap", "Roadmap"))),

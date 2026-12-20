@@ -575,3 +575,16 @@ html.mo .fc.rv,html.mo .seat.rv,html.mo .rsv.rv,html.mo .abf-pn.rv,html.mo .tt9l
 @media(max-width:760px){.bgr.b3{grid-template-columns:minmax(0,1fr)}.bgr.b3 .bfig:nth-child(3){width:auto}}
 .egate.solo,.egate.solo:nth-child(even){grid-template-columns:minmax(0,1fr);max-width:760px}.egate.solo .gtx{order:0}
 .gtx p strong,.fc p strong{font-weight:600;color:var(--white)}
+
+/* v0.31: checkout button in the founding price card */
+.seat .seat-btn{align-self:flex-start;margin-top:8px}
+#take-a-seat{scroll-margin-top:110px}
+
+/* v0.31: live founding-seat count in the price card */
+.seatlive{border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);padding:16px 0;margin:4px 0 6px}
+.sl-n{font-family:TM;font-size:.84rem;letter-spacing:.04em;color:var(--muted)}
+.sl-n b{font:300 2rem/1 var(--head);letter-spacing:-.03em;color:var(--white);margin-right:4px}
+.sl-g{list-style:none;display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:14px 0 10px;padding:0;max-width:340px}
+.sl-g li{aspect-ratio:1;border:1px solid #a78bfa80;border-radius:5px;background:transparent;transition:background .4s,box-shadow .4s}
+.sl-g li.on{background:#7c3aed;border-color:#7c3aed;box-shadow:0 0 10px #a78bfa66}
+.sl-s{font-family:TM;font-size:.72rem!important;letter-spacing:.04em;color:var(--eye)!important}
