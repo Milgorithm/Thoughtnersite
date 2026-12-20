@@ -10,9 +10,10 @@ PAGES = {  # file: (browser title, description, shown in top menu as)
     "features": ("Features | Thoughtner", "What is on the Thoughtner platform, and how far along each part is.", "Features"),
     "walls": ("The walls | Thoughtner", "What the Thoughtner platform keeps its agents away from, what it collects, and how far along each protection is.", "The walls"),
     "partnerships": ("Institutional partnerships | Thoughtner", "For think tanks, newsrooms, research institutes and consultancies that want original work back: what a partnership with Thoughtner would look like, and what the platform can show today.", None),
-    "partnerships-education": ("For education | Thoughtner", "For programs deciding which AI tools to permit: how Thoughtner makes a student think first, and what a reviewer can check for itself.", None),
-    "partnerships-corporate": ("For companies | Thoughtner", "For teams whose work has started to read like everyone else's: a research platform that has the team take a position first.", None),
-    "partnerships-government": ("For public agencies | Thoughtner", "For analysts whose recommendations carry a signature: what Thoughtner holds them to, and where the platform stands today.", None),
+    "partnerships-think-tanks": ("For think tanks | Thoughtner", "For fellows and analysts whose briefs carry a signature: what Thoughtner holds them to, and where the platform stands today.", None),
+    "partnerships-journalism": ("For journalism | Thoughtner", "For reporters and editors who answer for what runs: how Thoughtner keeps the judgment with the newsroom, and where the platform stands today.", None),
+    "partnerships-research": ("For researchers | Thoughtner", "For institutes and labs deciding how AI fits their work: how Thoughtner makes a researcher think first, and what a reviewer can check for itself.", None),
+    "partnerships-consulting": ("For consultants | Thoughtner", "For firms whose recommendations have started to read like everyone else's: a research platform that has the team take a position first.", None),
     "originality-optical": ("Originality Optical: coming soon | Thoughtner", "Coming soon: a set of questions for telling whether an AI platform adds to a person's thinking or stands in for it.", None),
     "self-hosting": ("Self-hosting | Thoughtner", "Self-hosting, the Thoughtner way: the thinking runs in your own head. The platform itself is hosted by us, with no on-premise install.", None),
     "why-pay-more-for-less": ("Why pay more for less? | Thoughtner", "Thoughtner costs more than a general assistant and does less of your work. The honest answer to why anyone would pay for that.", None),
@@ -37,7 +38,7 @@ def header(cur):
 FOOT = (  # footer columns: heading, then (page, link text)
     ("Platform", (("how-it-works", "How it works"), ("features", "Features"), ("walls", "The walls"), ("self-hosting", "Self-hosting"), ("roadmap", "Roadmap"))),
     ("Why Thoughtner", (("thoughtner-vs-agent", "Thoughtner vs. agent"), ("philosophy", "Philosophy"), ("why-pay-more-for-less", "Why pay more for less?"), ("originality-optical", "Originality Optical: <span>coming soon</span><small>Does an AI add to your thinking, or stand in for it?</small>"))),
-    ("Partnerships", (("partnerships", "Institutional partnerships"), ("partnerships-education", "Education"), ("partnerships-corporate", "Corporate"), ("partnerships-government", "Government"))),
+    ("Partnerships", (("partnerships", "Institutional partnerships"), ("partnerships-think-tanks", "Think tanks"), ("partnerships-journalism", "Journalism"), ("partnerships-research", "Research"), ("partnerships-consulting", "Consulting"))),
     ("Company", (("pricing", "Pricing"), ("founder", "About the founder"), ("contact", "Contact"), ("terms", "Terms of use"), ("privacy", "Privacy"))),
 )
 def footer(cur):
@@ -49,12 +50,14 @@ def footer(cur):
     cols = "".join(f'<div class="fcol"><h2>{h}</h2><ul>{"".join(item(k, lab) for k, lab in ls)}</ul></div>' for h, ls in FOOT)
     return f'''<footer><div class="c"><div class="ftop"><div class="fbrand">{WM}<p class="ft">Your thought partner</p><p class="duo"><i>The art of thinking.</i> <b><span aria-hidden="true">[</span>The science of AI.<span aria-hidden="true">]</span></b></p><p class="fsay">Switching the currency of AI execution from money to cognition.</p><a class="fpill" href="{ea}"><i aria-hidden="true"></i>Early access<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div><nav class="fcols" aria-label="Footer">{cols}</nav></div><div class="fword" aria-hidden="true"><p><i>Thought</i><b><span>[</span>ner<span>]</span></b></p></div><div class="fbase"><span>© 2026 Thoughtner. All rights reserved.</span><span>A Milgorithm Technologies platform</span></div></div></footer>
 '''
+# The institutional seats block, shown on the partnerships hub and its four pages wherever a body holds <!--seats-->.
+SEATS = '''<div class="rsv rv"><div><p class="eye"><b>[10%]</b> Institutional seats</p><h3>Reserve seats from the same 100-seat cap<span class="d">.</span></h3><p>Partner institutions can buy and hold seats out of the shared pool of <strong>50 founding seats, 100 max</strong>, at the price everyone pays: <strong>$399 a month per seat</strong> in the first 50, and <strong>$499</strong> after. Seats can be held before they are assigned, then handed to a named fellow, reporter, researcher or consultant when the work begins.</p><p>No single organization can crowd out independent thinkers or steer the corpus.</p></div><ul><li><span>Price per seat</span><b>$399 in the first 50, $499 after</b></li><li><span>Per institution, in the first 50</span><b>up to 5 seats</b></li><li><span>Per institution, at 100</span><b>10 max</b></li><li><span>Unassigned seats</span><b>on standby until needed</b></li><li><span>Assigned seats</span><b>one named person, no shared logins</b></li><li><span>Reassignment</span><b>when a role or fellowship turns over</b></li><li><span>Past 100</span><b>no expansion</b></li></ul><p class="rsn">[ not built ] Checkout sells one seat at a time today. To reserve for an institution, write to <a href="mailto:beta@thoughtner.ai?subject=Institutional%20seats">beta@thoughtner.ai</a>.</p></div>'''
 head = (SRC / "_head.html").read_text(); tail = (SRC / "_footer_scripts.html").read_text()
 for key, (title, desc, _) in PAGES.items():
     h = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", head)
     h = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{desc}">', h)
     h = h.replace('<link rel="icon"', f'<link rel="canonical" href="https://thoughtner.com/{"" if key == "index" else key}">\n<link rel="icon"')
     if key != "index": h = h.replace('d.classList.add("mo","intro-on")', 'd.classList.add("mo","go")')  # the wordmark intro plays on the home page only
-    body = (SRC / f"{key}.html").read_text()
+    body = (SRC / f"{key}.html").read_text().replace("<!--seats-->", SEATS)
     (OUT / f"{key}.html").write_text(h + header(key) + '\n<main id="main">\n' + body + "</main>\n\n" + footer(key) + tail)
     print("built", key)

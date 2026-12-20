@@ -1,2 +1,32 @@
 [build]
   publish = "public"
+
+# v0.30: the old institution pages lead to their reworked pages.
+[[redirects]]
+  from = "/partnerships-education"
+  to = "/partnerships-research"
+  status = 301
+[[redirects]]
+  from = "/partnerships-education.html"
+  to = "/partnerships-research"
+  status = 301
+
+# v0.30: the old institution pages lead to their reworked pages.
+[[redirects]]
+  from = "/partnerships-corporate"
+  to = "/partnerships-consulting"
+  status = 301
+[[redirects]]
+  from = "/partnerships-corporate.html"
+  to = "/partnerships-consulting"
+  status = 301
+
+# v0.30: the old institution pages lead to their reworked pages.
+[[redirects]]
+  from = "/partnerships-government"
+  to = "/partnerships-think-tanks"
+  status = 301
+[[redirects]]
+  from = "/partnerships-government.html"
+  to = "/partnerships-think-tanks"
+  status = 301

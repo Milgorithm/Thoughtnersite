@@ -3,7 +3,7 @@
 Version 0.30 (draft, not published) · December 20, 2026 · Built with Claude for Quintin Lee. The app itself lives at thoughtner.ai and is a separate project: nothing here touches it.
 
 ## What is here
-- `src/` page bodies, one file per page, plus the shared head and scripts. Eighteen pages: Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Institutional partnerships (with pages for education, companies and public agencies, linked from the footer), Originality Optical (a coming-soon page, footer only), Self-hosting (footer only), Why pay more for less? (footer only), Roadmap (footer only), Pricing (footer only), About the founder (footer only, v0.30 draft), Terms of use, Privacy.
+- `src/` page bodies, one file per page, plus the shared head and scripts. Nineteen pages: Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Institutional partnerships (with pages for think tanks, journalism, research and consulting, linked from the footer; reworked in the v0.30 draft from the earlier education, companies and public agencies pages, whose addresses redirect), Originality Optical (a coming-soon page, footer only), Self-hosting (footer only), Why pay more for less? (footer only), Roadmap (footer only), Pricing (footer only), About the founder (footer only, v0.30 draft), Terms of use, Privacy.
 - `build.py` puts the shared header and footer around each body and writes `public/`. Run `python3 build.py` after any change.
 - `public/` the finished site. Netlify publishes this folder (`netlify.toml`). No build step is needed on Netlify.
 
