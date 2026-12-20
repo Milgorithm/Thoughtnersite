@@ -543,3 +543,6 @@ footer .fcol a small{display:block;margin-top:5px;font-size:.78rem;line-height:1
 .fc,.seat,.rsv,.abf-pn,.wf p,.tt9l{transition:box-shadow .3s,border-color .3s}
 html.mo .fc.rv,html.mo .seat.rv,html.mo .rsv.rv,html.mo .abf-pn.rv,html.mo .tt9l.rv{transition:box-shadow .3s 0s,border-color .3s 0s,opacity .8s calc(var(--i,0)*110ms),translate .8s cubic-bezier(.16,1,.3,1) calc(var(--i,0)*110ms)}
 @media(hover:hover){.fc:hover,.seat:hover,.rsv:hover,.abf-pn:hover,.wf p:hover,.tt9l:hover{border-color:#a78bfa;box-shadow:0 0 0 1px #a78bfa40,0 0 30px #a78bfa4d,0 24px 60px -40px rgba(46,16,101,.45)}}
+/* Founder card: a larger wordmark, and the portrait filling most of the card (Quintin, December 20, 2026). */
+.abf-ph .wm{font-size:clamp(36px,3.2vw,46px)}
+.abf-ph img{left:0;transform:none;width:100%;height:88%;object-fit:cover;object-position:56% 100%}
