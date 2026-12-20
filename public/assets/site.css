@@ -546,3 +546,24 @@ html.mo .fc.rv,html.mo .seat.rv,html.mo .rsv.rv,html.mo .abf-pn.rv,html.mo .tt9l
 /* Founder card: a larger wordmark, and the portrait filling most of the card (Quintin, December 20, 2026). */
 .abf-ph .wm{font-size:clamp(36px,3.2vw,46px)}
 .abf-ph img{left:0;transform:none;width:100%;height:88%;object-fit:cover;object-position:56% 100%}
+
+/* v0.30 Pricing: the Ledger of Opening (a receipt, like the Receipt of Thought), the refund line and the own-workspace block. */
+.pay2{margin-top:14px;max-width:620px;color:#55526a;line-height:1.7}
+.ldg-e{margin-top:90px}
+.ldg{font-family:TM;background:#fff;color:#0c0a10;border:1px solid #d9d2ec;border-radius:6px;padding:40px 40px 30px;max-width:920px;margin-top:28px;font-size:.86rem;box-shadow:0 30px 70px -40px rgba(76,29,149,.55)}
+.ldg .wm{font-size:28px;--wt:#0c0a10;--wb:#afaeb3;--wn:#7c3aed}
+.ldg h3{font-size:.74rem;letter-spacing:.22em;font-weight:400;color:#6f6b82;margin-top:8px}.ldg-s{color:#55526a;margin-top:6px;font-size:.8rem}
+.ldg ol{list-style:none;margin:24px 0 0;padding:0}.ldg li{padding:18px 0;border-top:1px dashed #cbc3e2}
+.ldg summary{display:grid;grid-template-columns:104px auto minmax(20px,1fr) auto;gap:8px 12px;align-items:baseline;cursor:pointer;list-style:none}.ldg summary::-webkit-details-marker{display:none}
+.ldg summary:focus-visible{outline:3px solid #7c3aed;outline-offset:4px}
+.stp{justify-self:start;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:#7c3aed;border:1.5px solid #7c3aed;border-radius:4px;padding:3px 7px;transform:rotate(-3deg)}
+.ldt{font-weight:500}.ldg summary i{border-bottom:2px dotted #b9aedb;transform:translateY(-4px)}.ldg summary b{font-weight:500;color:#7c3aed;letter-spacing:.08em}
+.ldd{grid-column:2/-1;color:#55526a;line-height:1.6;font-size:.8rem}
+.ldn{margin:12px 0 0 116px;padding:9px 12px;border-left:2px solid #7c3aed;background:#f4f1fd;font-size:.78rem;line-height:1.55}
+.ldf{margin:0;padding-top:16px;border-top:2px solid #0c0a10}.ldf div{display:flex;justify-content:space-between;gap:16px;padding:5px 0;text-transform:uppercase;letter-spacing:.06em;font-size:.78rem}.ldf dd{margin:0;text-align:right}.ldf div:first-child dd{color:#7c3aed;font-weight:500}
+.ldk{margin-top:14px;font-size:.72rem;color:#6f6b82}
+.own{margin-top:56px;padding:44px;border-radius:30px;background:var(--card);border:1px solid var(--line);transition:box-shadow .3s,border-color .3s}
+.own h3{font:300 clamp(1.6rem,2.6vw,2.2rem)/1.15 var(--head);letter-spacing:-.04em;color:var(--white);margin-top:18px}.own p:not(.eye){color:var(--text);line-height:1.7;margin-top:14px;max-width:760px}.own p.rsn{font-family:TM;font-size:.8rem;color:var(--muted)}.own .rsn .st{margin-right:8px}.own .rsn a{color:var(--eye);text-decoration:underline;text-underline-offset:3px}
+@media(hover:hover){.own:hover{border-color:#a78bfa;box-shadow:0 0 0 1px #a78bfa40,0 0 30px #a78bfa4d}}
+@media(max-width:760px){.ldg{padding:28px 20px 24px}.ldg summary{grid-template-columns:auto minmax(12px,1fr) auto}.stp,.ldd{grid-column:1/-1}.ldn{margin-left:0}.own{padding:32px 24px}.ldg-e{margin-top:70px}}
+.own{display:flex;flex-direction:column;align-items:flex-start}.own .st{margin-top:18px}.own p.rsn{margin-top:10px}.rsv p.rsn{line-height:1.7}
