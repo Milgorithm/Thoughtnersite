@@ -574,3 +574,4 @@ html.mo .fc.rv,html.mo .seat.rv,html.mo .rsv.rv,html.mo .abf-pn.rv,html.mo .tt9l
 @media(max-width:1100px){.bgr.b3{grid-template-columns:repeat(2,minmax(0,1fr))}.bgr.b3 .bfig:nth-child(3){grid-column:1/-1;width:calc(50% - 16px);margin-inline:auto}}
 @media(max-width:760px){.bgr.b3{grid-template-columns:minmax(0,1fr)}.bgr.b3 .bfig:nth-child(3){width:auto}}
 .egate.solo,.egate.solo:nth-child(even){grid-template-columns:minmax(0,1fr);max-width:760px}.egate.solo .gtx{order:0}
+.gtx p strong,.fc p strong{font-weight:600;color:var(--white)}
