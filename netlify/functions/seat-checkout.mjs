@@ -35,13 +35,13 @@ export function buyerEmail(name) {
     "A full refund is available on request any time before the beta opens for you, including if it is still not open on March 31, 2027. Once it opens, this payment is your first month and is not refunded.",
     "Reply to this email with any question. It reaches us at beta@thoughtner.com.",
   ];
-  const text = `${hi}\n\n${lines.join("\n\n")}\n\nThe Terms: https://thoughtner.com/terms\nThe Ledger of Opening: https://thoughtner.com/pricing#ledger-of-opening\n\nThoughtner\nYour thought partner\nOperated by Milgorithm Technologies LLC`;
+  const text = `${hi}\n\n${lines.join("\n\n")}\n\nThe Terms: https://thoughtner.com/terms\nThe Ledger of Opening: https://thoughtner.com/pricing#ledger-of-opening\n\nThoughtner\nYour thought partner`;
   const p = (s, extra = "") => `<p style="margin:0 0 16px;font:16px/1.65 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#26222e${extra}">${s}</p>`;
   const html = `<!doctype html><html><body style="margin:0;background:#f4f2f8"><div style="max-width:560px;margin:0 auto;padding:36px 28px;background:#ffffff">
 <p style="margin:0 0 28px;font:italic 28px/1 Georgia,serif;color:#0c0a10">Thought<span style="font:500 22px monospace;color:#7c3aed">[</span><span style="font:500 22px monospace;color:#0c0a10">ner</span><span style="font:500 22px monospace;color:#7c3aed">]</span></p>
 ${p(esc(hi))}${p(`<strong>${lines[0]}</strong>`)}${lines.slice(1, 4).map((l) => p(l)).join("")}${p(lines[4])}
 ${p(`<a href="https://thoughtner.com/terms" style="color:#6d28d9">The Terms</a> &nbsp;·&nbsp; <a href="https://thoughtner.com/pricing#ledger-of-opening" style="color:#6d28d9">The Ledger of Opening</a>`)}
-<p style="margin:28px 0 0;font:13px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#6b6478">Thoughtner, your thought partner. Operated by Milgorithm Technologies LLC.</p>
+<p style="margin:28px 0 0;font:13px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#6b6478">Thoughtner, your thought partner.</p>
 </div></body></html>`;
   return { subject: "Your founding seat is held", text, html };
 }
