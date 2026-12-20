@@ -35,7 +35,7 @@ def header(cur):
 '''
 FOOT = (  # footer columns: heading, then (page, link text)
     ("Platform", (("how-it-works", "How it works"), ("features", "Features"), ("walls", "The walls"), ("self-hosting", "Self-hosting"), ("roadmap", "Roadmap"))),
-    ("Why Thoughtner", (("thoughtner-vs-agent", "Thoughtner vs. agent"), ("philosophy", "Philosophy"), ("why-pay-more-for-less", "Why pay more for less?"), ("originality-optical", "Originality Optical: <span>coming soon</span>"))),
+    ("Why Thoughtner", (("thoughtner-vs-agent", "Thoughtner vs. agent"), ("philosophy", "Philosophy"), ("why-pay-more-for-less", "Why pay more for less?"), ("originality-optical", "Originality Optical: <span>coming soon</span><small>Does an AI add to your thinking, or stand in for it?</small>"))),
     ("Partnerships", (("partnerships", "Institutional partnerships"), ("partnerships-education", "Education"), ("partnerships-corporate", "Corporate"), ("partnerships-government", "Government"))),
     ("Company", (("pricing", "Pricing"), ("contact", "Contact"), ("terms", "Terms of use"), ("privacy", "Privacy"))),
 )

@@ -1,12 +1,12 @@
 # Thoughtner website: handoff
 
-Version 1.3 · December 18, 2026 (earlier versions are in the history) · Built with Claude for Quintin Lee.
+Version 1.4 · December 20, 2026 (earlier versions are in the history) · Built with Claude for Quintin Lee.
 
 For the next agent working on thoughtner.com. It overlaps `README.md`: the README says what the site is and how it is laid out; this file adds Quintin's rules, the current state, and what is open. It replaces nothing. It sits in the repository root and is not published (Netlify serves `public/` only).
 
 ## 1. Where things stand
 
-- Live: https://thoughtner.com, site v0.28, 17 pages. Repository `Milgorithm/Thoughtnersite`, branch `main`. Netlify publishes `public/` from `main` with no build step.
+- Live: https://thoughtner.com, site v0.29, 17 pages. Repository `Milgorithm/Thoughtnersite`, branch `main`. Netlify publishes `public/` from `main` with no build step.
 - **Sales are open.** The Pricing page's button goes to a live Stripe checkout for founding seats (section 6). Treat every change to Pricing, Terms and Privacy as a change to a page people buy from.
 - The app is a separate project (`Milgorithm/Augmentee`). Nothing here touches it. Never change the app or its files from website work.
 
@@ -87,6 +87,15 @@ He has "minor visual issues" with the current site that he has not listed yet. A
 7. The Roadmap does not mention the prototype or the founding-member benefits.
 
 ## 8. Open decisions, his to make
+
+Raised with v0.29 (Home: tax-free thought vs. a taxed paid skip, the $399 seat block, Cross-check, the bike-lanes walkthrough, the Thought Table). He published knowing these were open:
+
+- **Which gates money can skip.** Home says "eligible gates". The app's notes allow money for Deep Research runs only. "Why pay more for less?" still says "Gates you cannot skip", and Education says drafting stays locked until a student has defended a position. Align them once he decides.
+- **Multiple providers per domain.** The app's tool matrix shows none for Policy and one for Academic. Home says "as it opens". Do not strengthen it until it is true.
+- **The reason for the 100 cap.** Home says research quality. He earlier tied 50 seats to the database plan's 50 slots.
+- **The waitlist.** Home says freed seats go "in order". Terms section 3 says access may open "in any order".
+- **The word "tax".** For his accountant and attorney: calling a fee a tax, and a receipt showing "TAX $0.00", while checkout collects no sales tax.
+- Not built, and marked so on Home: Thought Credits, paid skips, the Thought Table's source and framing notes.
 
 - Settled in v0.28: refunds step down (all before the workspace is ready, 75 percent on days 1 to 14, 50 percent on days 15 to 30, none after), monthly billing starts automatically after an email at least 14 days ahead, the law is Virginia's, and Terms and Privacy are in force from December 18, 2026. No attorney has reviewed them.
 - Done: checkout has a required consent box for the automatic monthly billing, and its wording matches the Terms.
