@@ -570,3 +570,7 @@ html.mo .fc.rv,html.mo .seat.rv,html.mo .rsv.rv,html.mo .abf-pn.rv,html.mo .tt9l
 .all100{margin-top:110px;padding-top:70px;border-top:1px solid var(--line)}.fc p a,.pay a,.pay2 a,.vend p a,.rsn a{color:var(--eye);text-decoration:underline;text-underline-offset:3px}.pay2 a{color:#6d28d9}.rsv .rsn a{white-space:normal}
 @media(max-width:760px){.all100{margin-top:80px;padding-top:54px}}
 @media(min-width:761px) and (max-width:1100px){.all100 .fgrid .fc:nth-child(3){grid-column:1/-1;width:calc(50% - 12px);margin-inline:auto}}
+.bgr.b3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1100px){.bgr.b3{grid-template-columns:repeat(2,minmax(0,1fr))}.bgr.b3 .bfig:nth-child(3){grid-column:1/-1;width:calc(50% - 16px);margin-inline:auto}}
+@media(max-width:760px){.bgr.b3{grid-template-columns:minmax(0,1fr)}.bgr.b3 .bfig:nth-child(3){width:auto}}
+.egate.solo,.egate.solo:nth-child(even){grid-template-columns:minmax(0,1fr);max-width:760px}.egate.solo .gtx{order:0}
