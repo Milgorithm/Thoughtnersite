@@ -1,6 +1,6 @@
 # Thoughtner website: handoff
 
-Version 1.8 · December 20, 2026 (earlier versions are in the history) · Built with Claude for Quintin Lee.
+Version 1.9 · December 31, 2026 (v1.9: the Ideation Pad agent Humi is renamed Platho on every page, Quintin, December 31, 12:54 PM; `public/assets/img/checkout-humi.png` keeps its name, nothing in the site refers to it; v1.8 December 20; earlier versions are in the history) · Built with Claude for Quintin Lee.
 
 For the next agent working on thoughtner.com. It overlaps `README.md`: the README says what the site is and how it is laid out; this file adds Quintin's rules, the current state, and what is open. It replaces nothing. It sits in the repository root and is not published (Netlify serves `public/` only).
 
@@ -149,5 +149,5 @@ Raised with v0.29 (Home: tax-free thought vs. a taxed paid skip, the $399 seat b
 
 ## 9. For his attorney and accountant
 
-- Attorney: presale terms and the refund rule; one payment covering an open-ended wait; the 7-day promise; the price-lock wording and what ends it; what is owed if the desktop edition never ships; the "over a billion data points" line and the named networks; trademarks (Thoughtner, Rede, Humi, Thought Credits, S3T).
+- Attorney: presale terms and the refund rule; one payment covering an open-ended wait; the 7-day promise; the price-lock wording and what ends it; what is owed if the desktop edition never ships; the "over a billion data points" line and the named networks; trademarks (Thoughtner, Rede, Platho (formerly Humi, renamed December 31, 2026), Thought Credits, S3T).
 - Accountant: sales tax on founding seats; how money taken before delivery is recorded; whether a waived future fee affects that.

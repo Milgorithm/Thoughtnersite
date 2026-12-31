@@ -5,7 +5,7 @@ PROSE={"p","h1","h2","h3","h4","h5","h6","figcaption","blockquote","label","a","
 VOID={"br","img","input","source","meta","link","hr","wbr"}
 EXCL={"wm","intro","iw","il","fword","ng","hu","ht","hb","hf","he","hm","perch","sr"}
 SKIPTAG={"script","style","title","svg","textarea"}
-NOUNS=[("deep research","Deep Research"),("inquiry incubator","Inquiry Incubator"),("rabbit hole","Rabbit Hole"),("generate gate","Generate Gate"),("ideation pad","Ideation Pad"),("thought table","Thought Table"),("thought credits","Thought Credits"),("march","March"),("s3t","S3T"),("rede","Rede"),("humi","Humi"),("thoughtner's","Thoughtner's"),("thinker's","Thinker's")]
+NOUNS=[("deep research","Deep Research"),("inquiry incubator","Inquiry Incubator"),("rabbit hole","Rabbit Hole"),("generate gate","Generate Gate"),("ideation pad","Ideation Pad"),("thought table","Thought Table"),("thought credits","Thought Credits"),("march","March"),("s3t","S3T"),("rede","Rede"),("platho","Platho"),("thoughtner's","Thoughtner's"),("thinker's","Thinker's")]
 TOK=re.compile(r"(<!--.*?-->|<[^>]+>)",re.S)
 def fix(html):
     out=[];changes=[];stack=[]  # each: [tag, classes, seen_text, prose, br_reset]
