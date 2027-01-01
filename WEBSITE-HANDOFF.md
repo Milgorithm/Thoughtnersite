@@ -1,6 +1,6 @@
 # Thoughtner website: handoff
 
-Version 1.9 · December 31, 2026 (v1.9: the Ideation Pad agent Humi is renamed Platho on every page, Quintin, December 31, 12:54 PM; `public/assets/img/checkout-humi.png` keeps its name, nothing in the site refers to it; v1.8 December 20; earlier versions are in the history) · Built with Claude for Quintin Lee.
+Version 1.10 · January 1, 2027 (v1.10: site v0.32, see section 7b; v1.9: the Ideation Pad agent Humi is renamed Platho on every page, Quintin, December 31, 12:54 PM; `public/assets/img/checkout-humi.png` keeps its name, nothing in the site refers to it; v1.8 December 20; earlier versions are in the history) · Built with Claude for Quintin Lee.
 
 For the next agent working on thoughtner.com. It overlaps `README.md`: the README says what the site is and how it is laid out; this file adds Quintin's rules, the current state, and what is open. It replaces nothing. It sits in the repository root and is not published (Netlify serves `public/` only).
 
@@ -125,6 +125,11 @@ Published on his word (10:45 AM), together with the Stripe checkout wording. The
 - Held out: his brief's line that the four fields reflect the founder's background. His record shows no journalism. Add it, and its link to the founder page, once he confirms the wording.
 - New page `founder.html` (About the founder, footer, Company column), on the layout of the founder block of his research site, in Thoughtner's colours. Photo: `public/assets/img/quintin-lee.webp`, from his cut-out original. The Service line reads "A career in Army Intelligence and Information Operations": his wording, given December 20, 2026 at 10:07 AM after the conflict with his earlier rule on public copy was raised. The brief's further phrase about leading an organization inside a named kind of Army unit stays out unless he asks for it. The bio paragraph matches it, on his word at 10:10 AM: "his U.S. Army career in intelligence and information operations".
 - A subtle purple glow on hover for card surfaces site-wide (pointer devices only).
+
+## 7b. What v0.32 changed (January 1, 2027)
+
+- His ruling, January 1, 2027, 1:34 PM: the consultants the site is for are management consultants at firms, not solo practitioners. Home's opening line, the institutional seats block, the Consulting page's label and browser title, and the partnerships card link now say "management consultants". No firm is named on the site. The footer link and the address stay "Consulting" and `partnerships-consulting`.
+- His rule, January 1, 2027, 1:26 and 1:29 PM: copy aimed at every reader is domain agnostic ("we market to thinkers not individual domains"). A page tied to one field uses that field's wording, so the four Thoughtnership pages keep theirs. Open: whether Home's opening line and the seats block should name example professions at all.
 
 ## 8. Open decisions, his to make
 
