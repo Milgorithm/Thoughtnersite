@@ -1,6 +1,6 @@
 # Thoughtner public site (thoughtner.com)
 
-Version 0.32 (January 1, 2027: consultants named as management consultants; live once merged to `main`) · Built with Claude for Quintin Lee. The app itself lives at thoughtner.ai and is a separate project: nothing here touches it.
+Version 0.32 (published January 1, 2027) · Built with Claude for Quintin Lee. The app itself lives at thoughtner.ai and is a separate project: nothing here touches it.
 
 ## What is here
 - `src/` page bodies, one file per page, plus the shared head and scripts. Nineteen pages: Home, How it works, Thoughtner vs. agent, Philosophy, Features, The walls, Institutional partnerships (with pages for think tanks, journalism, research and consulting, linked from the footer; reworked in v0.30 from the earlier education, companies and public agencies pages, whose addresses redirect), Originality Optical (a coming-soon page, footer only), Self-hosting (footer only), Why pay more for less? (footer only), Roadmap (footer only), Pricing (footer only), About the founder (footer only), Terms of use, Privacy.

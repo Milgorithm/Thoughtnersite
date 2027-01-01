@@ -6,7 +6,7 @@ For the next agent working on thoughtner.com. It overlaps `README.md`: the READM
 
 ## 1. Where things stand
 
-- Live: https://thoughtner.com, site v0.30, 19 pages. Repository `Milgorithm/Thoughtnersite`, branch `main`. Netlify publishes `public/` from `main` with no build step.
+- Live: https://thoughtner.com, site v0.32, 19 pages. Repository `Milgorithm/Thoughtnersite`, branch `main`. Netlify publishes `public/` from `main` with no build step.
 - **Sales are open.** The Pricing page's button goes to a live Stripe checkout for founding seats (section 6). Treat every change to Pricing, Terms and Privacy as a change to a page people buy from.
 - The app is a separate project (`Milgorithm/Augmentee`). Nothing here touches it. Never change the app or its files from website work.
 
@@ -128,8 +128,8 @@ Published on his word (10:45 AM), together with the Stripe checkout wording. The
 
 ## 7b. What v0.32 changed (January 1, 2027)
 
-- His ruling, January 1, 2027, 1:34 PM: the consultants the site is for are management consultants at firms, not solo practitioners. Home's opening line, the institutional seats block, the Consulting page's label and browser title, and the partnerships card link now say "management consultants". No firm is named on the site. The footer link and the address stay "Consulting" and `partnerships-consulting`.
-- His rule, January 1, 2027, 1:26 and 1:29 PM: copy aimed at every reader is domain agnostic ("we market to thinkers not individual domains"). A page tied to one field uses that field's wording, so the four Thoughtnership pages keep theirs. Open: whether Home's opening line and the seats block should name example professions at all.
+- His ruling, January 1, 2027, 1:34 PM: the consultants the site is for are management consultants at firms, not solo practitioners. The Consulting page's label and browser title, and the partnerships card link, now say "management consultants". No firm is named on the site. The footer link and the address stay "Consulting" and `partnerships-consulting`.
+- His rule, January 1, 2027, 1:26 and 1:29 PM: copy aimed at every reader is domain agnostic ("we market to thinkers not individual domains"). A page tied to one field uses that field's wording, so the four Thoughtnership pages keep theirs. On his choice (January 1, 2027, 1:44 PM, published on the same answer), Home's opening line and the institutional seats block no longer name any profession: "people who have to defend their conclusions" and "a named thinker".
 
 ## 8. Open decisions, his to make
 
